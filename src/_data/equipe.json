@@ -18,8 +18,8 @@
       "en": "Master's students"
     },
     "ic": {
-      "pt": "Iniciação científica",
-      "en": "Undergraduate researchers"
+      "pt": "Graduação",
+      "en": "Undergraduates"
     }
   },
   "pessoas": [
@@ -94,6 +94,18 @@
         "resumo": ""
       },
       "categoria": "doutorado"
+    },
+    {
+      "nome": "Giovanna Blunt Salvio",
+      "funcao": {
+        "pt": "Graduanda (TCC) · Geografia/UFF",
+        "en": "Undergraduate (thesis) · Geography/UFF"
+      },
+      "categoria": "ic",
+      "pesquisa": {
+        "titulo": "",
+        "resumo": ""
+      }
     },
     {
       "nome": "Guilherme de Almeida Muniz Filho",
@@ -350,12 +362,6 @@
       "nome": "Rômulo Weckmüller Vieira",
       "ano": 2022,
       "trabalho": ""
-    },
-    {
-      "nivel": "graduacao",
-      "nome": "Giovanna Blunt Salvio",
-      "ano": 2026,
-      "trabalho": "Estágio supervisionado"
     },
     {
       "nivel": "graduacao",
