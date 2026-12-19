@@ -131,7 +131,14 @@
           }
         },
         {
-          "nome": "Juan",
+          "nome": "Juan Poli Salabert",
+          "funcao": {
+            "pt": "Iniciação científica, Geografia/UFF",
+            "en": "Undergraduate researcher, Geography/UFF"
+          }
+        },
+        {
+          "nome": "Marina Gomes",
           "funcao": {
             "pt": "Iniciação científica, Geografia/UFF",
             "en": "Undergraduate researcher, Geography/UFF"
