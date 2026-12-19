@@ -240,13 +240,13 @@ p { margin: 0 0 1em; }
 .pessoa { display: flex; gap: 1rem; align-items: flex-start; }
 .pessoa h3 { font-size: 1.1rem; margin: .2rem 0 .2rem; }
 .pessoa p { margin: 0 0 .4rem; }
-.avatar { position: relative; flex-shrink: 0; width: 64px; height: 56px; display: grid; place-items: center; }
+.avatar { position: relative; flex-shrink: 0; width: 96px; height: 84px; display: grid; place-items: center; }
 /* Foto recortada no hexágono do logo, com a moldura por cima */
 .avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%;
   clip-path: polygon(28.4% 7.8%, 71.6% 7.8%, 93.1% 49.8%, 71.6% 91.8%, 28.4% 91.8%, 6.9% 49.8%); }
 .avatar img + .logo-hex { z-index: 1; }
 .avatar .logo-hex { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--grafite); }
-.avatar span { font: 700 1.2rem var(--f-titulo); }
+.avatar span { font: 700 1.7rem var(--f-titulo); }
 .links { display: flex; gap: 1rem; font: 500 .9rem var(--f-texto); }
 .parceiros { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
 .parceiros li { border-top: 3px solid var(--ambar); padding: 1rem 0 0; display: flex; flex-direction: column; gap: .2rem; }
