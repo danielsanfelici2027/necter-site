@@ -375,3 +375,7 @@ p { margin: 0 0 1em; }
 .projeto-mais li { margin-bottom: .3rem; }
 .projeto-mais .palavras { margin-top: 1rem; }
 .projeto-site { margin: .25rem 0 0; font-weight: 500; }
+.pessoa details.pesquisa { margin: .35rem 0 .5rem; font-size: .88rem; }
+.pessoa details.pesquisa p { margin-top: .5rem; line-height: 1.55; color: var(--suave); }
+.pessoa details.pesquisa .pesquisa-titulo { color: var(--grafite); font-style: italic; }
+.pessoa details.pesquisa .pendente { font-style: italic; }
