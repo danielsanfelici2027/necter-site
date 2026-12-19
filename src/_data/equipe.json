@@ -1,20 +1,31 @@
 {
-  "_nota": "Rascunho: confirmar nomes, vínculos e links (Lattes/ORCID) antes de publicar. Fotos vão em src/assets/img/equipe/.",
+  "_nota": "Composição conforme o Diretório de Grupos de Pesquisa do CNPq (espelho consultado em 19/12/2026). Fotos vão em src/assets/img/equipe/.",
   "grupos": [
     {
-      "titulo": { "pt": "Coordenação", "en": "Coordinator" },
+      "titulo": { "pt": "Liderança", "en": "Group leaders" },
       "pessoas": [
         {
           "nome": "Daniel Sanfelici",
-          "funcao": { "pt": "Professor Associado, Departamento de Geografia (UFF)", "en": "Associate Professor, Department of Geography (UFF)" },
+          "funcao": { "pt": "Líder · Professor Associado, Departamento de Geografia (UFF)", "en": "Leader · Associate Professor, Department of Geography (UFF)" },
           "bio": {
             "pt": "Bolsista de Produtividade CNPq (PQ-2) e Cientista do Nosso Estado (FAPERJ). Pesquisa a financeirização imobiliária, o capitalismo de gestão de ativos e a economia política urbana no Brasil e na América Latina.",
             "en": "CNPq Research Productivity Fellow (PQ-2) and FAPERJ Cientista do Nosso Estado. Works on real estate financialization, asset management capitalism and urban political economy in Brazil and Latin America."
           },
-          "lattes": "",
-          "orcid": "",
-          "foto": ""
+          "lattes": "", "orcid": "", "foto": ""
+        },
+        {
+          "nome": "Lúcia Zanin Shimbo",
+          "funcao": { "pt": "Vice-líder · Universidade de São Paulo", "en": "Co-leader · Universidade de São Paulo" },
+          "lattes": "", "orcid": "", "foto": ""
         }
+      ]
+    },
+    {
+      "titulo": { "pt": "Pesquisadores", "en": "Researchers" },
+      "pessoas": [
+        { "nome": "Caio Zarino Jorge Alves", "funcao": { "pt": "Pesquisador", "en": "Researcher" } },
+        { "nome": "Maira Magnani", "funcao": { "pt": "Pesquisadora · FFLCH/USP", "en": "Researcher · FFLCH/USP" } },
+        { "nome": "Rubens Moreira Rodrigues de Carvalho", "funcao": { "pt": "Pesquisador", "en": "Researcher" } }
       ]
     },
     {
@@ -22,7 +33,6 @@
       "pessoas": [
         { "nome": "Gabriel Amilton Bezerra Barros", "funcao": { "pt": "Doutorando, POSGEO/UFF", "en": "PhD candidate, POSGEO/UFF" } },
         { "nome": "Marcelo Luiz Delizio Araujo", "funcao": { "pt": "Doutorando, POSGEO/UFF", "en": "PhD candidate, POSGEO/UFF" } },
-        { "nome": "Marcos Vinicius Ribeiro", "funcao": { "pt": "Doutorando, POSGEO/UFF", "en": "PhD candidate, POSGEO/UFF" } },
         { "nome": "Pedro Henrique Pereira Leite dos Santos", "funcao": { "pt": "Doutorando, POSGEO/UFF", "en": "PhD candidate, POSGEO/UFF" } }
       ]
     },
@@ -35,18 +45,26 @@
       ]
     },
     {
-      "titulo": { "pt": "Pesquisadores associados", "en": "Associate researchers" },
+      "titulo": { "pt": "Especialização", "en": "Specialisation" },
       "pessoas": [
-        { "nome": "Maira Magnani", "funcao": { "pt": "FFLCH/USP", "en": "FFLCH/USP" } },
-        { "nome": "Maria Fiszon", "funcao": { "pt": "[vínculo a confirmar]", "en": "[affiliation to confirm]" } }
+        { "nome": "Raphael Rocha dos Reis", "funcao": { "pt": "Especialização", "en": "Specialisation student" } }
       ]
     }
   ],
   "parceiros": [
-    { "nome": "Olivier Crevoisier", "instituicao": "Université de Neuchâtel", "pais": { "pt": "Suíça", "en": "Switzerland" } },
     { "nome": "Ludovic Halbert", "instituicao": "LATTS · Université Gustave Eiffel", "pais": { "pt": "França", "en": "France" } },
+    { "nome": "Olivier Crevoisier", "instituicao": "Université de Neuchâtel", "pais": { "pt": "Suíça", "en": "Switzerland" } },
     { "nome": "José Gasca Zamora", "instituicao": "UNAM", "pais": { "pt": "México", "en": "Mexico" } },
-    { "nome": "Sarita Pillay Gonzalez", "instituicao": "University of the Witwatersrand", "pais": { "pt": "África do Sul", "en": "South Africa" } },
-    { "nome": "Lúcia Shimbo", "instituicao": "Universidade de São Paulo", "pais": { "pt": "Brasil", "en": "Brazil" } }
+    { "nome": "Sarita Pillay Gonzalez", "instituicao": "University of the Witwatersrand", "pais": { "pt": "África do Sul", "en": "South Africa" } }
+  ],
+  "egressos": [
+    { "nome": "Amanda Santos Felix", "periodo": "2019–2020" },
+    { "nome": "André Almeida de Abreu", "periodo": "2017–2022" },
+    { "nome": "Eduardo Lopes Pederneira", "periodo": "2017–2022" },
+    { "nome": "Gilberto Eidi Teramoto Oliveira", "periodo": "2017–2020" },
+    { "nome": "Marco Lourenço Nepomuceno", "periodo": "2017" },
+    { "nome": "Marcos de Lazaro D'Avila Garcia", "periodo": "2017–2024" },
+    { "nome": "Patricia Riqueza Rezende", "periodo": "2017–2020" },
+    { "nome": "Raquel Conceição Carvalho", "periodo": "2021–2024" }
   ]
 }

@@ -2,21 +2,23 @@
 <div class="duas-col">
   <div class="texto-longo">
     {% if L == "pt" %}
-    <p class="destaque">O NECTER — Núcleo de Estudos em Economia e Território — reúne pesquisadores do Departamento de Geografia e do Programa de Pós-Graduação em Geografia (POSGEO) da Universidade Federal Fluminense.</p>
+    <p class="destaque">O NECTER — Núcleo de Estudos em Economia e Território — é um grupo de pesquisa do Departamento de Geografia da Universidade Federal Fluminense, criado em 2017 e registrado no Diretório de Grupos de Pesquisa do CNPq.</p>
     <p>O núcleo investiga as relações entre finanças, propriedade e produção do espaço. Nosso foco é o que chamamos de capitalismo de gestão de ativos: a crescente centralidade de gestoras de recursos, fundos de investimento e investidores institucionais na organização da propriedade de imóveis, infraestruturas e recursos naturais.</p>
     <p>Partimos de uma tradição de economia política e de geografia econômica relacional para perguntar quem são esses agentes, onde estão, onde investem e por quais mecanismos extraem valor dos territórios. Combinamos construção de bases de dados, análise de documentos e entrevistas com agentes do mercado.</p>
-    <p>O núcleo mantém um grupo de leitura e pesquisa quinzenal, aberto a estudantes de graduação e pós-graduação, e parcerias com pesquisadores no Brasil, na Europa, no México e na África do Sul.</p>
+    <p>Organizado em duas linhas de pesquisa — <em>Dinâmica imobiliária e produção urbana</em> e <em>Economia, Sociedade e Território</em> —, o grupo já contribuiu para a formação de 8 mestres, 2 doutores e 4 pós-doutorados. Suas atividades são financiadas pela FAPERJ e pelo CNPq.</p>
+    <p>O núcleo mantém um grupo de leitura e pesquisa quinzenal, aberto a estudantes de graduação e pós-graduação, e parcerias com a Université de Neuchâtel (Suíça), o LATTS/Université Gustave Eiffel (França) e a UNAM (México).</p>
     {% else %}
-    <p class="destaque">NECTER — the Centre for Studies on Economy and Territory — brings together researchers from the Department of Geography and the Graduate Program in Geography (POSGEO) at Universidade Federal Fluminense, Brazil.</p>
+    <p class="destaque">NECTER — the Centre for Studies on Economy and Territory — is a research group at the Department of Geography, Universidade Federal Fluminense (Brazil), founded in 2017 and registered in the CNPq Directory of Research Groups.</p>
     <p>We study the relations between finance, property and the production of space. Our focus is what we call asset management capitalism: the growing centrality of asset managers, investment funds and institutional investors in organising the ownership of real estate, infrastructure and natural resources.</p>
     <p>Drawing on political economy and relational economic geography, we ask who these actors are, where they are located, where they invest and through which mechanisms they extract value from territories. Our methods combine database building, document analysis and interviews with market actors.</p>
-    <p>The group runs a fortnightly reading and research group, open to undergraduate and graduate students, and works with partners in Brazil, Europe, Mexico and South Africa.</p>
+    <p>Organised around two research lines — <em>Real estate dynamics and urban production</em> and <em>Economy, Society and Territory</em> — the group has trained 8 master's graduates, 2 PhDs and 4 postdoctoral researchers. Its work is funded by FAPERJ and CNPq.</p>
+    <p>The group runs a fortnightly reading and research group, open to undergraduate and graduate students, and works with the Université de Neuchâtel (Switzerland), LATTS/Université Gustave Eiffel (France) and UNAM (Mexico).</p>
     {% endif %}
   </div>
   <aside class="lateral">
     <h2 class="rotulo">{{ site.ui.linhas | t(L) }}</h2>
     <ol class="linhas linhas-compactas">
-      {% for l in linhas %}<li><span class="num">0{{ loop.index }}</span><h3>{{ l.titulo | t(L) }}</h3><p>{{ l.texto | t(L) }}</p></li>{% endfor %}
+      {% for l in linhas %}<li><span class="num">0{{ loop.index }}</span><h3>{{ l.titulo | t(L) }}</h3><ul class="palavras">{% for w in l.palavras[L] %}<li>{{ w }}</li>{% endfor %}</ul></li>{% endfor %}
     </ol>
   </aside>
 </div>

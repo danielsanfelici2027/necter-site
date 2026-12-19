@@ -19,7 +19,7 @@
     <h2 class="rotulo">{{ site.ui.linhas | t(L) }}</h2>
     <ol class="linhas">
       {% for l in linhas %}
-      <li><span class="num">0{{ loop.index }}</span><h3>{{ l.titulo | t(L) }}</h3><p>{{ l.texto | t(L) }}</p></li>
+      <li><span class="num">0{{ loop.index }}</span><h3>{{ l.titulo | t(L) }}</h3><p>{{ l.texto | t(L) }}</p><ul class="palavras">{% for w in l.palavras[L] %}<li>{{ w }}</li>{% endfor %}</ul></li>
       {% endfor %}
     </ol>
   </div>

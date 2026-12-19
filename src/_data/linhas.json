@@ -1,30 +1,24 @@
 [
   {
-    "titulo": { "pt": "Capitalismo de gestão de ativos", "en": "Asset management capitalism" },
+    "titulo": { "pt": "Dinâmica imobiliária e produção urbana", "en": "Real estate dynamics and urban production" },
     "texto": {
-      "pt": "Gestoras de recursos, fundos de investimento e investidores institucionais: como organizam a propriedade e moldam territórios.",
-      "en": "Asset managers, investment funds and institutional investors: how they organise ownership and shape territories."
+      "pt": "A linha de pesquisa abrange estudos que examinem a interação entre políticas públicas urbanas e mercado imobiliário nas mudanças no ordenamento territorial das cidades. Procura-se atentar para as diferentes escalas de formulação e execução das políticas urbanas e as formas de articulação e conflito entre agentes privados na transformação dos territórios urbanos.",
+      "en": "This line examines the interplay between urban public policy and the real estate market in reshaping the territorial order of cities. It pays attention to the different scales at which urban policies are designed and implemented, and to the forms of coordination and conflict among private actors in the transformation of urban territories."
+    },
+    "palavras": {
+      "pt": ["Políticas urbanas", "Mercado imobiliário", "Ordenamento urbano", "Planejamento e gestão urbana"],
+      "en": ["Urban policy", "Real estate market", "Urban land-use regulation", "Urban planning and management"]
     }
   },
   {
-    "titulo": { "pt": "Financeirização imobiliária", "en": "Real estate financialization" },
+    "titulo": { "pt": "Economia, Sociedade e Território", "en": "Economy, Society and Territory" },
     "texto": {
-      "pt": "Fundos imobiliários, incorporação e mercado de terras: a transformação do espaço urbano em ativo financeiro.",
-      "en": "REITs, development and land markets: the transformation of urban space into a financial asset."
-    }
-  },
-  {
-    "titulo": { "pt": "Infraestrutura e ativos verdes", "en": "Infrastructure and green assets" },
-    "texto": {
-      "pt": "Concessões, privatizações e transição energética como novas fronteiras de investimento.",
-      "en": "Concessions, privatisation and the energy transition as new investment frontiers."
-    }
-  },
-  {
-    "titulo": { "pt": "Economia política urbana", "en": "Urban political economy" },
-    "texto": {
-      "pt": "Renda da terra, extrativismo urbano e o papel do Estado na produção da cidade.",
-      "en": "Land rent, urban extractivism and the role of the state in producing the city."
+      "pt": "Busca-se interrogar o papel dos principais agentes econômicos e seus contextos de ação nas dinâmicas de transformação dos territórios. Atenta-se para forças de mudança ligadas à financeirização da economia, às estratégias dos principais grupos econômicos e às conexões destas últimas com políticas públicas de desenvolvimento econômico. Destaca-se a importância de compreender os arranjos institucionais subjacentes à (inter)ação econômica na conformação dos territórios.",
+      "en": "This line questions the role of major economic actors and their contexts of action in the transformation of territories. It focuses on forces of change linked to the financialization of the economy, the strategies of leading economic groups and their connections with economic development policies, stressing the institutional arrangements that underpin economic (inter)action in shaping territories."
+    },
+    "palavras": {
+      "pt": ["Desenvolvimento regional", "Financeirização", "Instituições"],
+      "en": ["Regional development", "Financialization", "Institutions"]
     }
   }
 ]
