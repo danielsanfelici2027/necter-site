@@ -175,6 +175,31 @@
             "titulo": "",
             "resumo": ""
           }
+        },
+        {
+          "nome": "Iasmim Azevedo de Oliveira",
+          "funcao": {
+            "pt": "Mestranda, POSGEO/UFF",
+            "en": "Master's student, POSGEO/UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/6819320108061782",
+          "orcid": "https://orcid.org/0009-0009-6076-1833",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
+        },
+        {
+          "nome": "Juan Poli Salabert",
+          "funcao": {
+            "pt": "Mestrando, POSGEO/UFF",
+            "en": "Master's student, POSGEO/UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/3095385602139525",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
         }
       ]
     },
@@ -185,29 +210,12 @@
       },
       "pessoas": [
         {
-          "nome": "Iasmim Azevedo de Oliveira",
-          "funcao": {
-            "pt": "Iniciação científica, Geografia/UFF",
-            "en": "Undergraduate researcher, Geography/UFF"
-          },
-          "lattes": "http://lattes.cnpq.br/6819320108061782",
-          "orcid": "https://orcid.org/0009-0009-6076-1833"
-        },
-        {
           "nome": "Isabel Emi Correa Vazquez",
           "funcao": {
             "pt": "Iniciação científica, Geografia/UFF",
             "en": "Undergraduate researcher, Geography/UFF"
           },
           "lattes": "http://lattes.cnpq.br/4731505381154690"
-        },
-        {
-          "nome": "Juan Poli Salabert",
-          "funcao": {
-            "pt": "Iniciação científica, Geografia/UFF",
-            "en": "Undergraduate researcher, Geography/UFF"
-          },
-          "lattes": "http://lattes.cnpq.br/3095385602139525"
         },
         {
           "nome": "Marina Avelar Gomes Martins",
