@@ -10,6 +10,7 @@
     <div>
       <h2>{{ p.titulo | t(L) }}</h2>
       <p>{{ p.resumo | t(L) }}</p>
+      {% if p.site %}<p class="projeto-site"><a href="{{ p.site }}" target="_blank" rel="noopener">{{ "Site do projeto" if L == "pt" else "Project website" }} ↗</a></p>{% endif %}
       {% if p.mais %}
       <details class="projeto-mais">
         <summary>{{ "Mais sobre o projeto" if L == "pt" else "More about the project" }}</summary>

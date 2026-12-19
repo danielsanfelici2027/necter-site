@@ -379,3 +379,4 @@ p { margin: 0 0 1em; }
 .projeto-mais ul:not(.palavras), .projeto-mais ol { margin: 0; padding-left: 1.2rem; }
 .projeto-mais li { margin-bottom: .3rem; }
 .projeto-mais .palavras { margin-top: 1rem; }
+.projeto-site { margin: .25rem 0 0; font-weight: 500; }
