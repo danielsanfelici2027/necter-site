@@ -14,7 +14,7 @@
       <details class="projeto-mais">
         <summary>{{ "Mais sobre o projeto" if L == "pt" else "More about the project" }}</summary>
         {% if p.mais.objetivo %}<h3>{{ "Objetivo geral" if L == "pt" else "Main objective" }}</h3><p>{{ p.mais.objetivo | t(L) }}</p>{% endif %}
-        {% if p.mais.frentes %}<h3>{{ "Segmentos estudados" if L == "pt" else "Segments studied" }}</h3><ul>{% for x in p.mais.frentes %}<li>{{ x | t(L) }}</li>{% endfor %}</ul>{% endif %}
+        {% if p.mais.frentes %}<h3>{% if p.mais.frentesTitulo %}{{ p.mais.frentesTitulo | t(L) }}{% else %}{{ "Segmentos estudados" if L == "pt" else "Segments studied" }}{% endif %}</h3><ul>{% for x in p.mais.frentes %}<li>{{ x | t(L) }}</li>{% endfor %}</ul>{% endif %}
         {% if p.mais.etapas %}<h3>{{ "Como a pesquisa é feita" if L == "pt" else "How the research is done" }}</h3><ol>{% for x in p.mais.etapas %}<li>{{ x | t(L) }}</li>{% endfor %}</ol>{% endif %}
         {% if p.mais.palavras %}<ul class="palavras">{% for w in p.mais.palavras[L] %}<li>{{ w }}</li>{% endfor %}</ul>{% endif %}
       </details>

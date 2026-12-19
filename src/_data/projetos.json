@@ -72,7 +72,7 @@
   },
   {
     "titulo": {
-      "pt": "Extrativismo como política de desenvolvimento urbano? A reconfiguração periurbana sob o imperativo logístico",
+      "pt": "Extrativismo como política de desenvolvimento urbano? A reconfiguração peri-urbana sob o imperativo logístico",
       "en": "Extractivism as urban development policy? The peri-urban reconfiguration under the logistics imperative"
     },
     "financiador": "CNPq · Chamada MCTI/CNPq nº 16/2025 (PICTI), Faixa 1: Projeto em cooperação · Processo 446613/2025-8",
@@ -82,10 +82,74 @@
       "en": "Principal investigator"
     },
     "resumo": {
-      "pt": "Projeto de cooperação internacional com a Université de Neuchâtel (Suíça), em parceria com Olivier Crevoisier. Investiga a reconfiguração das periferias metropolitanas pela expansão da logística e dos investimentos imobiliários a ela associados, e em que medida essa expansão vem sendo promovida como política de desenvolvimento urbano.",
-      "en": "International cooperation project with the Université de Neuchâtel (Switzerland), in partnership with Olivier Crevoisier. It examines how logistics and the real estate investment tied to it are reshaping metropolitan peripheries, and to what extent this expansion is being promoted as urban development policy."
+      "pt": "Investiga a expansão logística periurbana em Extrema (MG), um dos principais polos logísticos do país, como resultado da articulação entre a reorganização das redes de distribuição impulsionada pelo comércio eletrônico, as políticas locais e regionais de incentivo e a atuação de investidores financeiros na produção do espaço. A partir dos debates sobre urbanização extensiva e planetária, financeirização e empreendedorismo urbano, busca compreender como coalizões que reúnem poder público local, proprietários de terra, incorporadores, gestoras de ativos e empresas usuárias convertem áreas rurais em galpões logísticos, com valorização fundiária acelerada, novas centralidades e impactos socioespaciais e ambientais. A hipótese é que esse modelo de crescimento tem priorizado a extração de rendas fundiárias no curto prazo em detrimento de um projeto de desenvolvimento de longo prazo. Projeto em cooperação com a Université de Neuchâtel (Suíça).",
+      "en": "Examines peri-urban logistics expansion in Extrema (Minas Gerais), one of Brazil's main logistics hubs, as the outcome of three intertwined forces: distribution networks reorganised by e-commerce, local and regional incentive policies, and financial investors' role in producing space. Drawing on debates on extended and planetary urbanisation, financialisation and urban entrepreneurialism, it asks how coalitions of local government, landowners, developers, asset managers and tenant firms turn rural land into logistics warehouses, driving rapid land value growth, new logistics centralities and socio-spatial and environmental impacts. The hypothesis is that this growth model has favoured short-term land rent extraction over a longer-term development project. A cooperation project with the Université de Neuchâtel (Switzerland)."
     },
-    "status": "andamento"
+    "status": "andamento",
+    "mais": {
+      "objetivo": {
+        "pt": "Investigar como a expansão logística periurbana em Extrema se estrutura pela convergência de três fatores e analisar seus efeitos sobre a valorização fundiária, a configuração territorial e o desenvolvimento regional.",
+        "en": "To investigate how peri-urban logistics expansion in Extrema is shaped by the convergence of three factors, and to analyse its effects on land values, territorial configuration and regional development."
+      },
+      "frentesTitulo": {
+        "pt": "Fatores investigados",
+        "en": "Factors investigated"
+      },
+      "frentes": [
+        {
+          "pt": "A demanda crescente por galpões, puxada pelo comércio eletrônico e pelas mudanças nos padrões de distribuição",
+          "en": "Growing demand for warehouses, driven by e-commerce and changing distribution patterns"
+        },
+        {
+          "pt": "As políticas municipais de atração e facilitação de empreendimentos logísticos",
+          "en": "Municipal policies to attract and fast-track logistics developments"
+        },
+        {
+          "pt": "A atuação de investidores financeiros interessados em extrair rendas imobiliárias",
+          "en": "Financial investors seeking to extract real estate rents"
+        }
+      ],
+      "etapas": [
+        {
+          "pt": "Reconstrução das ações do município na atração de investimentos logísticos: imprensa, plano diretor, leis de uso do solo e de incentivos, entrevistas com gestores públicos",
+          "en": "Reconstructing the municipality's efforts to attract logistics investment: press coverage, master plan, land use and incentive laws, interviews with local officials"
+        },
+        {
+          "pt": "Entrevistas com incorporadores, gestoras de ativos, empresas ocupantes dos galpões e consultorias, somadas a documentos de fundos imobiliários e da CVM",
+          "en": "Interviews with developers, asset managers, warehouse tenants and consultancies, alongside real estate fund documents and CVM filings"
+        },
+        {
+          "pt": "Análise espacial em SIG da expansão das zonas logísticas e da conversão de áreas rurais",
+          "en": "GIS analysis of the spread of logistics zones and the conversion of rural land"
+        },
+        {
+          "pt": "Efeitos locais sobre emprego, arrecadação e preços de terra e moradia, a partir de dados públicos e da percepção de moradores",
+          "en": "Local effects on jobs, tax revenue and land and housing prices, from public data and residents' perceptions"
+        },
+        {
+          "pt": "Difusão do “modelo Extrema” para outros municípios que vêm recebendo grandes investimentos em logística",
+          "en": "How the “Extrema model” spreads to other municipalities receiving large logistics investments"
+        }
+      ],
+      "palavras": {
+        "pt": [
+          "Periurbanização",
+          "Logística",
+          "Financeirização",
+          "Empreendedorismo urbano",
+          "Valorização fundiária",
+          "Extrema (MG)"
+        ],
+        "en": [
+          "Peri-urbanisation",
+          "Logistics",
+          "Financialisation",
+          "Urban entrepreneurialism",
+          "Land value capture",
+          "Extrema (MG)"
+        ]
+      }
+    }
   },
   {
     "titulo": {
