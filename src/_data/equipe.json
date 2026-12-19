@@ -1,70 +1,197 @@
 {
-  "_nota": "Composição conforme o Diretório de Grupos de Pesquisa do CNPq (espelho consultado em 19/12/2026). Fotos vão em src/assets/img/equipe/.",
+  "_nota": "Só quem participa do dia a dia do núcleo. Fotos vão em src/assets/img/equipe/.",
   "grupos": [
     {
-      "titulo": { "pt": "Liderança", "en": "Group leaders" },
+      "titulo": {
+        "pt": "Coordenação",
+        "en": "Coordinator"
+      },
       "pessoas": [
         {
           "nome": "Daniel Sanfelici",
-          "funcao": { "pt": "Líder · Professor Associado, Departamento de Geografia (UFF)", "en": "Leader · Associate Professor, Department of Geography (UFF)" },
+          "funcao": {
+            "pt": "Professor Associado, Departamento de Geografia (UFF)",
+            "en": "Associate Professor, Department of Geography (UFF)"
+          },
           "bio": {
             "pt": "Bolsista de Produtividade CNPq (PQ-2) e Cientista do Nosso Estado (FAPERJ). Pesquisa a financeirização imobiliária, o capitalismo de gestão de ativos e a economia política urbana no Brasil e na América Latina.",
             "en": "CNPq Research Productivity Fellow (PQ-2) and FAPERJ Cientista do Nosso Estado. Works on real estate financialization, asset management capitalism and urban political economy in Brazil and Latin America."
           },
-          "lattes": "", "orcid": "", "foto": ""
-        },
-        {
-          "nome": "Lúcia Zanin Shimbo",
-          "funcao": { "pt": "Vice-líder · Universidade de São Paulo", "en": "Co-leader · Universidade de São Paulo" },
-          "lattes": "", "orcid": "", "foto": ""
+          "lattes": "",
+          "orcid": "",
+          "foto": ""
         }
       ]
     },
     {
-      "titulo": { "pt": "Pesquisadores", "en": "Researchers" },
+      "titulo": {
+        "pt": "Pesquisadoras",
+        "en": "Researchers"
+      },
       "pessoas": [
-        { "nome": "Caio Zarino Jorge Alves", "funcao": { "pt": "Pesquisador", "en": "Researcher" } },
-        { "nome": "Maira Magnani", "funcao": { "pt": "Pesquisadora · FFLCH/USP", "en": "Researcher · FFLCH/USP" } },
-        { "nome": "Rubens Moreira Rodrigues de Carvalho", "funcao": { "pt": "Pesquisador", "en": "Researcher" } }
+        {
+          "nome": "Maira Magnani",
+          "funcao": {
+            "pt": "Pesquisadora · FFLCH/USP",
+            "en": "Researcher · FFLCH/USP"
+          }
+        },
+        {
+          "nome": "Maria Fiszon",
+          "funcao": {
+            "pt": "[vínculo a confirmar]",
+            "en": "[affiliation to confirm]"
+          }
+        }
       ]
     },
     {
-      "titulo": { "pt": "Doutorado", "en": "PhD candidates" },
+      "titulo": {
+        "pt": "Doutorado",
+        "en": "PhD candidates"
+      },
       "pessoas": [
-        { "nome": "Gabriel Amilton Bezerra Barros", "funcao": { "pt": "Doutorando, POSGEO/UFF", "en": "PhD candidate, POSGEO/UFF" } },
-        { "nome": "Marcelo Luiz Delizio Araujo", "funcao": { "pt": "Doutorando, POSGEO/UFF", "en": "PhD candidate, POSGEO/UFF" } },
-        { "nome": "Pedro Henrique Pereira Leite dos Santos", "funcao": { "pt": "Doutorando, POSGEO/UFF", "en": "PhD candidate, POSGEO/UFF" } }
+        {
+          "nome": "Gabriel Amilton Bezerra Barros",
+          "funcao": {
+            "pt": "Doutorando, POSGEO/UFF",
+            "en": "PhD candidate, POSGEO/UFF"
+          }
+        },
+        {
+          "nome": "Marcelo Luiz Delizio Araujo",
+          "funcao": {
+            "pt": "Doutorando, POSGEO/UFF",
+            "en": "PhD candidate, POSGEO/UFF"
+          }
+        },
+        {
+          "nome": "Marcos Vinicius Ribeiro",
+          "funcao": {
+            "pt": "Doutorando, POSGEO/UFF",
+            "en": "PhD candidate, POSGEO/UFF"
+          }
+        },
+        {
+          "nome": "Pedro Henrique Pereira Leite dos Santos",
+          "funcao": {
+            "pt": "Doutorando, POSGEO/UFF",
+            "en": "PhD candidate, POSGEO/UFF"
+          }
+        }
       ]
     },
     {
-      "titulo": { "pt": "Mestrado", "en": "Master's students" },
+      "titulo": {
+        "pt": "Mestrado",
+        "en": "Master's students"
+      },
       "pessoas": [
-        { "nome": "Asafe de Oliveira Gonçalves Dias", "funcao": { "pt": "Mestrando, POSGEO/UFF", "en": "Master's student, POSGEO/UFF" } },
-        { "nome": "Calvin Monteiro Borges", "funcao": { "pt": "Mestrando, POSGEO/UFF", "en": "Master's student, POSGEO/UFF" } },
-        { "nome": "Guilherme de Almeida Muniz Filho", "funcao": { "pt": "Mestrando, POSGEO/UFF", "en": "Master's student, POSGEO/UFF" } }
+        {
+          "nome": "Asafe de Oliveira Gonçalves Dias",
+          "funcao": {
+            "pt": "Mestrando, POSGEO/UFF",
+            "en": "Master's student, POSGEO/UFF"
+          }
+        },
+        {
+          "nome": "Calvin Monteiro Borges",
+          "funcao": {
+            "pt": "Mestrando, POSGEO/UFF",
+            "en": "Master's student, POSGEO/UFF"
+          }
+        },
+        {
+          "nome": "Guilherme de Almeida Muniz Filho",
+          "funcao": {
+            "pt": "Mestrando, POSGEO/UFF",
+            "en": "Master's student, POSGEO/UFF"
+          }
+        }
       ]
     },
     {
-      "titulo": { "pt": "Especialização", "en": "Specialisation" },
+      "titulo": {
+        "pt": "Especialização",
+        "en": "Specialisation"
+      },
       "pessoas": [
-        { "nome": "Raphael Rocha dos Reis", "funcao": { "pt": "Especialização", "en": "Specialisation student" } }
+        {
+          "nome": "Raphael Rocha dos Reis",
+          "funcao": {
+            "pt": "Especialização",
+            "en": "Specialisation student"
+          }
+        }
       ]
     }
   ],
   "parceiros": [
-    { "nome": "Ludovic Halbert", "instituicao": "LATTS · Université Gustave Eiffel", "pais": { "pt": "França", "en": "France" } },
-    { "nome": "Olivier Crevoisier", "instituicao": "Université de Neuchâtel", "pais": { "pt": "Suíça", "en": "Switzerland" } },
-    { "nome": "José Gasca Zamora", "instituicao": "UNAM", "pais": { "pt": "México", "en": "Mexico" } },
-    { "nome": "Sarita Pillay Gonzalez", "instituicao": "University of the Witwatersrand", "pais": { "pt": "África do Sul", "en": "South Africa" } }
+    {
+      "nome": "Ludovic Halbert",
+      "instituicao": "LATTS · Université Gustave Eiffel",
+      "pais": {
+        "pt": "França",
+        "en": "France"
+      }
+    },
+    {
+      "nome": "Olivier Crevoisier",
+      "instituicao": "Université de Neuchâtel",
+      "pais": {
+        "pt": "Suíça",
+        "en": "Switzerland"
+      }
+    },
+    {
+      "nome": "José Gasca Zamora",
+      "instituicao": "UNAM",
+      "pais": {
+        "pt": "México",
+        "en": "Mexico"
+      }
+    },
+    {
+      "nome": "Sarita Pillay Gonzalez",
+      "instituicao": "University of the Witwatersrand",
+      "pais": {
+        "pt": "África do Sul",
+        "en": "South Africa"
+      }
+    }
   ],
   "egressos": [
-    { "nome": "Amanda Santos Felix", "periodo": "2019–2020" },
-    { "nome": "André Almeida de Abreu", "periodo": "2017–2022" },
-    { "nome": "Eduardo Lopes Pederneira", "periodo": "2017–2022" },
-    { "nome": "Gilberto Eidi Teramoto Oliveira", "periodo": "2017–2020" },
-    { "nome": "Marco Lourenço Nepomuceno", "periodo": "2017" },
-    { "nome": "Marcos de Lazaro D'Avila Garcia", "periodo": "2017–2024" },
-    { "nome": "Patricia Riqueza Rezende", "periodo": "2017–2020" },
-    { "nome": "Raquel Conceição Carvalho", "periodo": "2021–2024" }
+    {
+      "nome": "Amanda Santos Felix",
+      "periodo": "2019–2020"
+    },
+    {
+      "nome": "André Almeida de Abreu",
+      "periodo": "2017–2022"
+    },
+    {
+      "nome": "Eduardo Lopes Pederneira",
+      "periodo": "2017–2022"
+    },
+    {
+      "nome": "Gilberto Eidi Teramoto Oliveira",
+      "periodo": "2017–2020"
+    },
+    {
+      "nome": "Marco Lourenço Nepomuceno",
+      "periodo": "2017"
+    },
+    {
+      "nome": "Marcos de Lazaro D'Avila Garcia",
+      "periodo": "2017–2024"
+    },
+    {
+      "nome": "Patricia Riqueza Rezende",
+      "periodo": "2017–2020"
+    },
+    {
+      "nome": "Raquel Conceição Carvalho",
+      "periodo": "2021–2024"
+    }
   ]
 }
