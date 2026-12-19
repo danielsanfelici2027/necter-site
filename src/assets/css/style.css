@@ -241,7 +241,10 @@ p { margin: 0 0 1em; }
 .pessoa h3 { font-size: 1.1rem; margin: .2rem 0 .2rem; }
 .pessoa p { margin: 0 0 .4rem; }
 .avatar { position: relative; flex-shrink: 0; width: 64px; height: 56px; display: grid; place-items: center; }
-.avatar img { width: 100%; height: 100%; object-fit: cover; clip-path: var(--hex); }
+/* Foto recortada no hexágono do logo, com a moldura por cima */
+.avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%;
+  clip-path: polygon(28.4% 7.8%, 71.6% 7.8%, 93.1% 49.8%, 71.6% 91.8%, 28.4% 91.8%, 6.9% 49.8%); }
+.avatar img + .logo-hex { z-index: 1; }
 .avatar .logo-hex { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--grafite); }
 .avatar span { font: 700 1.2rem var(--f-titulo); }
 .pessoas-destaque { grid-template-columns: 1fr; }

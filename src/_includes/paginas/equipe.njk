@@ -6,7 +6,7 @@
     {% for p in g.pessoas %}
     <li class="pessoa">
       <div class="avatar" aria-hidden="true">
-        {% if p.foto %}<img src="{{ p.foto }}" alt="">{% else %}{% include "partials/logo.njk" %}<span>{{ p.nome | first }}</span>{% endif %}
+        {% if p.foto %}<img src="{{ p.foto }}" alt="" loading="lazy">{% include "partials/logo.njk" %}{% else %}{% include "partials/logo.njk" %}<span>{{ p.nome | first }}</span>{% endif %}
       </div>
       <div>
         <h3>{{ p.nome }}</h3>
