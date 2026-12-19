@@ -183,6 +183,60 @@
       "pt": "Cooperação internacional que reúne cerca de 20 pesquisadores de oito instituições francesas e brasileiras, entre elas a UFF. A partir do conceito de financeirização planetária, investiga como os mercados de capitais moldam as relações socioecológicas por meio da produção do espaço, com foco nos investimentos de gestoras de ativos em ativos reais — edifícios, galpões logísticos, datacenters, energia renovável, terras agrícolas e florestais — e na comparação entre França e Brasil.",
       "en": "An international collaboration bringing together some 20 researchers from eight French and Brazilian institutions, including UFF. Building on the concept of planetary financialisation, it examines how capital markets shape socio-ecological relations through the production of space, focusing on asset managers' investments in real assets — buildings, logistics warehouses, data centres, renewable energy, farmland and forests — and on a France–Brazil comparison."
     },
-    "status": "andamento"
+    "status": "andamento",
+    "mais": {
+      "objetivo": {
+        "pt": "Descrever e analisar como as relações socioecológicas se entrelaçam com os atores, instrumentos e capitais dos mercados financeiros, e como, inversamente, essas relações redefinem os contornos e o conteúdo das finanças.",
+        "en": "To describe and analyse how socio-ecological relationships are entangled with the actors, instruments and capital of financial markets, and how these relationships in turn redefine the contours and content of finance."
+      },
+      "frentesTitulo": {
+        "pt": "Objetivos científicos",
+        "en": "Scientific aims"
+      },
+      "frentes": [
+        {
+          "pt": "Mapear e explicar a fragmentação dos estudos geográficos sobre financeirização",
+          "en": "Map and explain the fragmentation of geographical studies of financialisation"
+        },
+        {
+          "pt": "Aprimorar, validar e testar o conceito de financeirização planetária",
+          "en": "Refine, validate and test the concept of planetary financialisation"
+        },
+        {
+          "pt": "Analisar a articulação dialética entre mercados financeiros e relações socioecológicas",
+          "en": "Analyse the dialectical articulation between financial markets and socio-ecological relationships"
+        }
+      ],
+      "etapas": [
+        {
+          "pt": "Análise da literatura, incluindo uma revisão sistemática com técnicas computacionais sobre bases internacionais, francesas e brasileiras",
+          "en": "Literature analysis, including a computational systematic review drawing on international, French and Brazilian databases"
+        },
+        {
+          "pt": "Diálogo científico entre as equipes: seminários internos trimestrais, oficinas de desenvolvimento conceitual e participação em eventos internacionais",
+          "en": "Scientific dialogue between the teams: quarterly internal seminars, conceptual development workshops and international events"
+        },
+        {
+          "pt": "Estudos de caso no Brasil e na França: análises setoriais (como logística e energias renováveis), regionais e de gestoras de ativos emblemáticas, além do mapeamento da indústria de gestão de ativos voltada a ativos reais",
+          "en": "Case studies in Brazil and France: sector analyses (such as logistics and renewable energy), regional studies and studies of emblematic asset managers, along with mapping the asset management industry focused on real assets"
+        }
+      ],
+      "palavras": {
+        "pt": [
+          "Financeirização planetária",
+          "Mercados de capitais",
+          "Relações socioecológicas",
+          "Gestoras de ativos",
+          "França e Brasil"
+        ],
+        "en": [
+          "Planetary financialisation",
+          "Capital markets",
+          "Socio-ecological relationships",
+          "Asset managers",
+          "France and Brazil"
+        ]
+      }
+    }
   }
 ]
