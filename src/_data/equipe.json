@@ -19,7 +19,11 @@
           },
           "lattes": "http://lattes.cnpq.br/8245022629363967",
           "orcid": "https://orcid.org/0000-0002-8292-5503",
-          "foto": ""
+          "foto": "",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
         }
       ]
     },
@@ -36,7 +40,11 @@
             "en": "Researcher · Stanford University"
           },
           "lattes": "http://lattes.cnpq.br/9587539861318834",
-          "orcid": "https://orcid.org/0000-0002-0074-5622"
+          "orcid": "https://orcid.org/0000-0002-0074-5622",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
         },
         {
           "nome": "Rubens Moreira Rodrigues de Carvalho",
@@ -45,7 +53,11 @@
             "en": "Researcher · UFF"
           },
           "lattes": "http://lattes.cnpq.br/1612465698065711",
-          "orcid": "https://orcid.org/0000-0002-0352-4622"
+          "orcid": "https://orcid.org/0000-0002-0352-4622",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
         },
         {
           "nome": "Maria Fiszon",
@@ -54,7 +66,11 @@
             "en": "Postdoctoral researcher · UFF"
           },
           "lattes": "http://lattes.cnpq.br/1335496187007848",
-          "orcid": "https://orcid.org/0000-0003-2490-2060"
+          "orcid": "https://orcid.org/0000-0003-2490-2060",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
         }
       ]
     },
