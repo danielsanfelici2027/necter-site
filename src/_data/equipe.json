@@ -3,15 +3,15 @@
   "grupos": [
     {
       "titulo": {
-        "pt": "Coordenação",
-        "en": "Coordinator"
+        "pt": "Pesquisadores",
+        "en": "Researchers"
       },
       "pessoas": [
         {
           "nome": "Daniel Sanfelici",
           "funcao": {
-            "pt": "Professor Associado, Departamento de Geografia (UFF)",
-            "en": "Associate Professor, Department of Geography (UFF)"
+            "pt": "Coordenador · Professor Associado, Departamento de Geografia (UFF)",
+            "en": "Coordinator · Associate Professor, Department of Geography (UFF)"
           },
           "bio": {
             "pt": "Bolsista de Produtividade CNPq (PQ-2) e Cientista do Nosso Estado (FAPERJ). Pesquisa a financeirização imobiliária, o capitalismo de gestão de ativos e a economia política urbana no Brasil e na América Latina.",
@@ -24,13 +24,52 @@
             "titulo": "",
             "resumo": ""
           }
+        },
+        {
+          "nome": "Maira Magnani",
+          "funcao": {
+            "pt": "Pesquisadora · Stanford University",
+            "en": "Researcher · Stanford University"
+          },
+          "lattes": "http://lattes.cnpq.br/9587539861318834",
+          "orcid": "https://orcid.org/0000-0002-0074-5622",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
+        },
+        {
+          "nome": "Maria Fiszon",
+          "funcao": {
+            "pt": "Pós-doutoranda · UFF",
+            "en": "Postdoctoral researcher · UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/1335496187007848",
+          "orcid": "https://orcid.org/0000-0003-2490-2060",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
+        },
+        {
+          "nome": "Rubens Moreira Rodrigues de Carvalho",
+          "funcao": {
+            "pt": "Pesquisador · UFF",
+            "en": "Researcher · UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/1612465698065711",
+          "orcid": "https://orcid.org/0000-0002-0352-4622",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
         }
       ]
     },
     {
       "titulo": {
-        "pt": "Integrantes",
-        "en": "Members"
+        "pt": "Pós-graduandos e estudantes",
+        "en": "Graduate and undergraduate students"
       },
       "pessoas": [
         {
@@ -130,19 +169,6 @@
           }
         },
         {
-          "nome": "Maira Magnani",
-          "funcao": {
-            "pt": "Pesquisadora · Stanford University",
-            "en": "Researcher · Stanford University"
-          },
-          "lattes": "http://lattes.cnpq.br/9587539861318834",
-          "orcid": "https://orcid.org/0000-0002-0074-5622",
-          "pesquisa": {
-            "titulo": "",
-            "resumo": ""
-          }
-        },
-        {
           "nome": "Marcelo Luiz Delizio Araujo",
           "funcao": {
             "pt": "Doutorando · POSGEO/UFF",
@@ -167,19 +193,6 @@
           }
         },
         {
-          "nome": "Maria Fiszon",
-          "funcao": {
-            "pt": "Pós-doutoranda · UFF",
-            "en": "Postdoctoral researcher · UFF"
-          },
-          "lattes": "http://lattes.cnpq.br/1335496187007848",
-          "orcid": "https://orcid.org/0000-0003-2490-2060",
-          "pesquisa": {
-            "titulo": "",
-            "resumo": ""
-          }
-        },
-        {
           "nome": "Marina Avelar Gomes Martins",
           "funcao": {
             "pt": "Iniciação científica · Geografia/UFF",
@@ -195,19 +208,6 @@
           },
           "lattes": "http://lattes.cnpq.br/0832578151245096",
           "orcid": "https://orcid.org/0000-0001-8637-7340",
-          "pesquisa": {
-            "titulo": "",
-            "resumo": ""
-          }
-        },
-        {
-          "nome": "Rubens Moreira Rodrigues de Carvalho",
-          "funcao": {
-            "pt": "Pesquisador · UFF",
-            "en": "Researcher · UFF"
-          },
-          "lattes": "http://lattes.cnpq.br/1612465698065711",
-          "orcid": "https://orcid.org/0000-0002-0352-4622",
           "pesquisa": {
             "titulo": "",
             "resumo": ""

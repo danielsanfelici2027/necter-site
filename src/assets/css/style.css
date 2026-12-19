@@ -236,7 +236,7 @@ p { margin: 0 0 1em; }
 .secao-titulo { font-size: 1.5rem; padding-bottom: .75rem; border-bottom: 1px solid var(--grafite); margin-bottom: 1.5rem; }
 
 /* Equipe */
-.pessoas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.75rem 2rem; }
+.pessoas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.75rem 2rem; }
 .pessoa { display: flex; gap: 1rem; align-items: flex-start; }
 .pessoa h3 { font-size: 1.1rem; margin: .2rem 0 .2rem; }
 .pessoa p { margin: 0 0 .4rem; }
@@ -247,8 +247,6 @@ p { margin: 0 0 1em; }
 .avatar img + .logo-hex { z-index: 1; }
 .avatar .logo-hex { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--grafite); }
 .avatar span { font: 700 1.2rem var(--f-titulo); }
-.pessoas-destaque { grid-template-columns: 1fr; }
-.pessoas-destaque .pessoa { max-width: 46rem; }
 .links { display: flex; gap: 1rem; font: 500 .9rem var(--f-texto); }
 .parceiros { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
 .parceiros li { border-top: 3px solid var(--ambar); padding: 1rem 0 0; display: flex; flex-direction: column; gap: .2rem; }
