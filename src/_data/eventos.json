@@ -2,57 +2,95 @@
   "_nota": "Participações de membros do NECTER em eventos. 'quando' é o texto exibido; 'ordem' (AAAA-MM-DD) só serve para ordenar. proximo: true para eventos futuros.",
   "itens": [
     {
-      "proximo": true, "ordem": "2027-05-17",
-      "quando": { "pt": "Maio de 2027", "en": "May 2027" },
+      "proximo": true,
+      "ordem": "2027-05-17",
+      "quando": {
+        "pt": "Maio de 2027",
+        "en": "May 2027"
+      },
       "evento": "XXII Encontro Nacional da ANPUR (Enanpur)",
       "local": "Brasília",
-      "tipo": { "pt": "Participação", "en": "Participation" },
-      "quem": "Daniel Sanfelici",
+      "tipo": {
+        "pt": "Participação",
+        "en": "Participation"
+      },
+      "quem": "Daniel Sanfelici, Pedro Leite, Calvin Monteiro Borges, Iasmim Azevedo de Oliveira e Juan Poli Salabert",
       "titulo": ""
     },
     {
-      "proximo": true, "ordem": "2027-06-01",
-      "quando": { "pt": "2027", "en": "2027" },
+      "proximo": true,
+      "ordem": "2027-06-01",
+      "quando": {
+        "pt": "2027",
+        "en": "2027"
+      },
       "evento": "XIX Simpósio Nacional de Geografia Urbana (SIMPURB)",
       "local": "Campinas",
-      "tipo": { "pt": "Mesa-redonda", "en": "Round table" },
+      "tipo": {
+        "pt": "Mesa-redonda",
+        "en": "Round table"
+      },
       "quem": "Daniel Sanfelici",
       "titulo": ""
     },
     {
       "ordem": "2026-07-01",
-      "quando": { "pt": "1–3 de julho de 2026", "en": "1–3 July 2026" },
+      "quando": {
+        "pt": "1–3 de julho de 2026",
+        "en": "1–3 July 2026"
+      },
       "evento": "38th SASE Annual Conference — Fighting Divisions: Conflict and Power in a Post-Globalisation Order",
       "local": "Sciences Po Bordeaux, França",
-      "tipo": { "pt": "Comunicação", "en": "Paper" },
+      "tipo": {
+        "pt": "Comunicação",
+        "en": "Paper"
+      },
       "quem": "Daniel Sanfelici",
       "titulo": "Rent extraction and the making of urban frontiers: a firm-centered approach",
       "link": "https://sase.org/events/2026-bordeaux/"
     },
     {
       "ordem": "2026-06-30",
-      "quando": { "pt": "2026", "en": "2026" },
+      "quando": {
+        "pt": "2026",
+        "en": "2026"
+      },
       "evento": "XXI Encontro Nacional de Geógrafos (ENG) — Geografia, Democracia e Lutas Sociais: um outro Brasil é possível",
       "local": "",
-      "tipo": { "pt": "Comunicação", "en": "Paper" },
+      "tipo": {
+        "pt": "Comunicação",
+        "en": "Paper"
+      },
       "quem": "Pedro Leite",
       "titulo": "A tributação como instrumento de gestão do solo: uma análise da interseção entre o IPTU e os vazios urbanos na Região Norte de Niterói (RJ)"
     },
     {
       "ordem": "2026-06-29",
-      "quando": { "pt": "2026", "en": "2026" },
+      "quando": {
+        "pt": "2026",
+        "en": "2026"
+      },
       "evento": "V Encontro ETTERN — Justiça Territorial e Ambiental: Conflitos Sociais e Novos Desafios de um Mundo em Transformação",
       "local": "",
-      "tipo": { "pt": "Comunicação", "en": "Paper" },
+      "tipo": {
+        "pt": "Comunicação",
+        "en": "Paper"
+      },
       "quem": "Pedro Leite",
       "titulo": "Contra-planejamento e geotecnologias: a identificação de vazios urbanos na Região Norte de Niterói (RJ) como assistência técnica para movimentos sociais"
     },
     {
       "ordem": "2026-06-28",
-      "quando": { "pt": "2026", "en": "2026" },
+      "quando": {
+        "pt": "2026",
+        "en": "2026"
+      },
       "evento": "14ª Conferência da Rede Lusófona de Morfologia Urbana (PNUM)",
       "local": "",
-      "tipo": { "pt": "Comunicação", "en": "Paper" },
+      "tipo": {
+        "pt": "Comunicação",
+        "en": "Paper"
+      },
       "quem": "Pedro Leite",
       "titulo": "Identificação de vazios urbanos: possibilidades de estudo de caso a partir do mapeamento de uso do solo urbano"
     }
