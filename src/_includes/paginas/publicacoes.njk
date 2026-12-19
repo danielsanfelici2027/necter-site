@@ -4,7 +4,7 @@
   {% for k, v in publicacoes.tipos %}{% if publicacoes.itens | temTipo(k) %}<button class="filtro" data-tipo="{{ k }}">{{ v | t(L) }}</button>{% endif %}{% endfor %}
 </div>
 {% for grupoAno in publicacoes.itens | porAno %}
-<section class="ano" data-ano="{{ grupoAno.ano }}">
+<section class="ano{% if not loop.first %} ano--anterior{% endif %}" data-ano="{{ grupoAno.ano }}">
   <h2 class="ano-titulo">{{ grupoAno.ano }}</h2>
   <ul class="pubs">
     {% for p in grupoAno.itens %}
