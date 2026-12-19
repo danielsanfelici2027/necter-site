@@ -323,3 +323,8 @@ p { margin: 0 0 1em; }
 .rodape p { margin: .4rem 0; }
 .rodape .miudo { color: rgba(251, 248, 242, .55); }
 @media (max-width: 800px) { .rodape-in { grid-template-columns: 1fr; } }
+
+.nivel-titulo { font: 500 .78rem var(--f-mono); text-transform: uppercase; letter-spacing: .1em; margin: 1.75rem 0 .5rem; color: var(--suave); }
+.egressos { list-style: none; margin: 0; padding: 0; }
+.egressos li { display: grid; grid-template-columns: 70px 1fr; gap: 1rem; padding: .8rem 0; border-bottom: 1px solid var(--linha); }
+.egressos p { margin: .15rem 0 0; color: var(--suave); font-size: .92rem; }

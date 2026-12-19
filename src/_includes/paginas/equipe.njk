@@ -29,7 +29,12 @@
 </section>
 <section class="secao">
   <h2 class="secao-titulo">{{ "Egressos" if L == "pt" else "Alumni" }}</h2>
-  <ul class="parceiros egressos">
-    {% for p in equipe.egressos %}<li><strong>{{ p.nome }}</strong><span class="miudo">{{ p.periodo }}</span></li>{% endfor %}
+  {% for nv in equipe.niveisEgressos %}
+  <h3 class="nivel-titulo">{{ nv.titulo | t(L) }}</h3>
+  <ul class="egressos">
+    {% for p in equipe.egressos %}{% if p.nivel == nv.chave %}
+    <li><span class="miudo">{{ p.ano }}</span><div><strong>{{ p.nome }}</strong>{% if p.trabalho %}<p>{{ p.trabalho }}</p>{% endif %}</div></li>
+    {% endif %}{% endfor %}
   </ul>
+  {% endfor %}
 </section>

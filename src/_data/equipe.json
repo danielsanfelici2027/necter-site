@@ -136,6 +136,14 @@
       }
     },
     {
+      "nome": "Félix Adisson",
+      "instituicao": "LATTS · Université Gustave Eiffel",
+      "pais": {
+        "pt": "França",
+        "en": "France"
+      }
+    },
+    {
       "nome": "Olivier Crevoisier",
       "instituicao": "Université de Neuchâtel",
       "pais": {
@@ -150,48 +158,104 @@
         "pt": "México",
         "en": "Mexico"
       }
-    },
-    {
-      "nome": "Sarita Pillay Gonzalez",
-      "instituicao": "University of the Witwatersrand",
-      "pais": {
-        "pt": "África do Sul",
-        "en": "South Africa"
-      }
     }
   ],
   "egressos": [
     {
-      "nome": "Amanda Santos Felix",
-      "periodo": "2019–2020"
+      "nivel": "doutorado",
+      "nome": "Gabriel Rodrigues da Silva",
+      "ano": 2025,
+      "trabalho": "O Imposto Predial e Territorial Urbano (IPTU) e a (in)justiça espacial em Niterói: análise da valorização desigual do solo urbano e seus efeitos na desigualdade socioespacial"
     },
     {
-      "nome": "André Almeida de Abreu",
-      "periodo": "2017–2022"
+      "nivel": "doutorado",
+      "nome": "Marcos de Lázaro d'Ávila Garcia",
+      "ano": 2023,
+      "trabalho": "Políticas de reconversão urbana de antigas áreas de uso produtivo: um estudo comparativo da zona portuária do Rio de Janeiro e da várzea do rio Tietê em São Paulo"
     },
     {
-      "nome": "Eduardo Lopes Pederneira",
-      "periodo": "2017–2022"
-    },
-    {
-      "nome": "Gilberto Eidi Teramoto Oliveira",
-      "periodo": "2017–2020"
-    },
-    {
-      "nome": "Marco Lourenço Nepomuceno",
-      "periodo": "2017"
-    },
-    {
-      "nome": "Marcos de Lazaro D'Avila Garcia",
-      "periodo": "2017–2024"
-    },
-    {
-      "nome": "Patricia Riqueza Rezende",
-      "periodo": "2017–2020"
-    },
-    {
+      "nivel": "mestrado",
       "nome": "Raquel Conceição Carvalho",
-      "periodo": "2021–2024"
+      "ano": 2025,
+      "trabalho": "Dinâmica imobiliária de Niterói/RJ: uma análise da produção do espaço urbano da cidade a partir dos aceites de obra"
+    },
+    {
+      "nivel": "mestrado",
+      "nome": "Lucia Helena Areas Peres",
+      "ano": 2023,
+      "trabalho": "Uma geografia dos fluxos de investimento do capital de risco no Brasil: uma análise a partir dos FIPs com participação em infraestrutura"
+    },
+    {
+      "nivel": "mestrado",
+      "nome": "Amanda Orozco Morais de Souza",
+      "ano": 2022,
+      "trabalho": "A revisão do Plano Diretor da cidade de Niterói: uma análise a partir da Geografia Política Urbana (coorientação)"
+    },
+    {
+      "nivel": "mestrado",
+      "nome": "Eduardo Lopes Pederneira",
+      "ano": 2020,
+      "trabalho": "A participação dos fundos de pensão nos serviços de infraestrutura: uma análise a partir da cidade do Rio de Janeiro"
+    },
+    {
+      "nivel": "mestrado",
+      "nome": "André de Almeida Abreu",
+      "ano": 2020,
+      "trabalho": "A Rede Intersetorial e a luta por justiça territorial no bairro do Caju"
+    },
+    {
+      "nivel": "posdoc",
+      "nome": "Caio Zarino Jorge Alves",
+      "ano": 2024,
+      "trabalho": ""
+    },
+    {
+      "nivel": "posdoc",
+      "nome": "Rubens Moreira Rodrigues de Carvalho",
+      "ano": 2023,
+      "trabalho": ""
+    },
+    {
+      "nivel": "posdoc",
+      "nome": "Rômulo Weckmüller Vieira",
+      "ano": 2022,
+      "trabalho": ""
+    },
+    {
+      "nivel": "graduacao",
+      "nome": "Gilberto Eidi Teramoto Oliveira",
+      "ano": 2019,
+      "trabalho": "Auto-segregação e dinâmicas urbanas: um estudo sobre São José dos Campos (TCC)"
+    }
+  ],
+  "niveisEgressos": [
+    {
+      "chave": "doutorado",
+      "titulo": {
+        "pt": "Doutorado",
+        "en": "PhD"
+      }
+    },
+    {
+      "chave": "mestrado",
+      "titulo": {
+        "pt": "Mestrado",
+        "en": "Master's"
+      }
+    },
+    {
+      "chave": "posdoc",
+      "titulo": {
+        "pt": "Pós-doutorado",
+        "en": "Postdoctoral"
+      }
+    },
+    {
+      "chave": "graduacao",
+      "titulo": {
+        "pt": "Graduação",
+        "en": "Undergraduate"
+      }
     }
   ]
 }
