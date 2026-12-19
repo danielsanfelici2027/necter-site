@@ -329,15 +329,15 @@
     },
     {
       "nivel": "mestrado",
-      "nome": "Eduardo Lopes Pederneira",
-      "ano": 2020,
-      "trabalho": "A participação dos fundos de pensão nos serviços de infraestrutura: uma análise a partir da cidade do Rio de Janeiro"
-    },
-    {
-      "nivel": "mestrado",
       "nome": "André de Almeida Abreu",
       "ano": 2020,
       "trabalho": "A Rede Intersetorial e a luta por justiça territorial no bairro do Caju"
+    },
+    {
+      "nivel": "mestrado",
+      "nome": "Eduardo Lopes Pederneira",
+      "ano": 2020,
+      "trabalho": "A participação dos fundos de pensão nos serviços de infraestrutura: uma análise a partir da cidade do Rio de Janeiro"
     },
     {
       "nivel": "posdoc",
@@ -350,6 +350,18 @@
       "nome": "Rômulo Weckmüller Vieira",
       "ano": 2022,
       "trabalho": ""
+    },
+    {
+      "nivel": "graduacao",
+      "nome": "Giovanna Blunt Salvio",
+      "ano": 2026,
+      "trabalho": "Estágio supervisionado"
+    },
+    {
+      "nivel": "graduacao",
+      "nome": "Alexandre Henrique Lins Filho",
+      "ano": 2025,
+      "trabalho": "Usos financeiros do território brasileiro: gênese e atualidade da capilaridade de serviços bancários (TCC)"
     },
     {
       "nivel": "graduacao",
