@@ -1,0 +1,22 @@
+{%- set L = lang -%}
+{%- set proximos = eventos.itens | proximosEventos(true) -%}
+{%- set realizados = eventos.itens | proximosEventos(false) -%}
+{% for bloco in [{ "titulo": ("Próximos" if L == "pt" else "Upcoming"), "itens": proximos }, { "titulo": ("Realizados" if L == "pt" else "Past"), "itens": realizados }] %}
+{% if bloco.itens.length %}
+<section class="secao">
+  <h2 class="secao-titulo">{{ bloco.titulo }}</h2>
+  <ul class="eventos">
+    {% for e in bloco.itens %}
+    <li class="evento">
+      <div class="evento-quando">{{ e.quando | t(L) }}</div>
+      <div>
+        <p class="evento-nome">{% if e.link %}<a href="{{ e.link }}">{{ e.evento }}</a>{% else %}{{ e.evento }}{% endif %}{% if e.local %}<span class="miudo"> · {{ e.local }}</span>{% endif %}</p>
+        <p class="evento-quem"><span class="etiqueta">{{ e.tipo | t(L) }}</span> {{ e.quem }}</p>
+        {% if e.titulo %}<p class="evento-titulo">“{{ e.titulo }}”</p>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endfor %}

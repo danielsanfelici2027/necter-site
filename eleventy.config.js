@@ -34,6 +34,10 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("temTipo", (itens, tipo) => (itens || []).some((i) => i.tipo === tipo));
 
+  eleventyConfig.addFilter("proximosEventos", (itens, futuros) =>
+    (itens || []).filter((e) => !!e.proximo === futuros)
+      .sort((a, b) => futuros ? a.ordem.localeCompare(b.ordem) : b.ordem.localeCompare(a.ordem)));
+
   eleventyConfig.addFilter("limite", (arr, n) => (arr || []).slice(0, n));
 
   for (const lang of ["pt", "en"]) {
