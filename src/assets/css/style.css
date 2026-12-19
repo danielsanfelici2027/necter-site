@@ -367,3 +367,15 @@ p { margin: 0 0 1em; }
 .pesquisa summary::after { content: " +"; }
 .pesquisa details[open] summary::after { content: " −"; }
 .pesquisa details p { margin-top: .5rem; color: var(--suave); line-height: 1.55; }
+
+/* Detalhes de projeto */
+.projeto-mais { margin-top: .75rem; }
+.projeto-mais summary { cursor: pointer; font-weight: 500; width: fit-content; border-bottom: 2px solid var(--ambar); list-style: none; }
+.projeto-mais summary::-webkit-details-marker { display: none; }
+.projeto-mais summary::after { content: " +"; }
+.projeto-mais[open] summary::after { content: " −"; }
+.projeto-mais h3 { font-size: 1rem; margin: 1.25rem 0 .35rem; }
+.projeto-mais p, .projeto-mais li { font-size: .95rem; color: var(--grafite-2); }
+.projeto-mais ul:not(.palavras), .projeto-mais ol { margin: 0; padding-left: 1.2rem; }
+.projeto-mais li { margin-bottom: .3rem; }
+.projeto-mais .palavras { margin-top: 1rem; }

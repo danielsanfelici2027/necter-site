@@ -4,17 +4,71 @@
       "pt": "A indústria de gestão de ativos no Brasil: uma análise da geografia dos investimentos e das práticas de extração de valor",
       "en": "The asset management industry in Brazil: the geography of investment and practices of value extraction"
     },
-    "financiador": "FAPERJ · Cientista do Nosso Estado",
+    "financiador": "FAPERJ · Edital nº 08/2025 · Cientista do Nosso Estado",
     "periodo": "2026–2028",
     "papel": {
       "pt": "Coordenação",
       "en": "Principal investigator"
     },
     "resumo": {
-      "pt": "Mapeia as gestoras de recursos que operam no Brasil, onde estão, onde investem e como extraem valor de imóveis, infraestrutura e ativos verdes. É o eixo do grupo de leitura e pesquisa do NECTER.",
-      "en": "Maps the asset managers operating in Brazil: where they are, where they invest and how they extract value from real estate, infrastructure and green assets. It anchors NECTER's reading and research group."
+      "pt": "Investiga o papel crescente das gestoras de ativos na economia brasileira e seus efeitos sobre o território. A partir do conceito de capitalismo de gestão de ativos, a pesquisa examina como essas empresas captam recursos de investidores institucionais e individuais e os alocam em infraestrutura, no mercado imobiliário e em produtos ditos sustentáveis, moldando padrões de desenvolvimento urbano e regional. A hipótese central é que as gestoras potencializam a extração de valor nos territórios ao combinar técnicas financeiras especializadas, uma governança do investimento orientada a retornos e a capacidade de influenciar a regulação dos mercados em que atuam.",
+      "en": "Examines the growing role of asset managers in the Brazilian economy and their effects on territory. Drawing on the concept of asset management capitalism, it looks at how these firms raise capital from institutional and individual investors and allocate it to infrastructure, real estate and so-called sustainable products, shaping urban and regional development. The core hypothesis is that asset managers intensify value extraction from territories by combining specialised financial techniques, return-oriented investment governance and the ability to influence the regulation of the markets they operate in."
     },
-    "status": "andamento"
+    "status": "andamento",
+    "mais": {
+      "objetivo": {
+        "pt": "Investigar a consolidação de um capitalismo de gestão de ativos no Brasil a partir das estratégias de crescimento e das geografias de investimento das gestoras que atuam em infraestrutura, no setor imobiliário e em produtos sustentáveis.",
+        "en": "To investigate the consolidation of asset management capitalism in Brazil through the growth strategies and investment geographies of asset managers active in infrastructure, real estate and sustainable products."
+      },
+      "frentes": [
+        {
+          "pt": "Setor imobiliário, comercial e residencial",
+          "en": "Real estate, commercial and residential"
+        },
+        {
+          "pt": "Infraestrutura: rodovias, portos, aeroportos, energia, água e saneamento",
+          "en": "Infrastructure: roads, ports, airports, energy, water and sanitation"
+        },
+        {
+          "pt": "Produtos rotulados como sustentáveis, como fundos verdes e investimentos de impacto",
+          "en": "Products labelled as sustainable, such as green funds and impact investment"
+        }
+      ],
+      "etapas": [
+        {
+          "pt": "Banco de dados inédito sobre as principais gestoras que operam no Brasil, a partir de registros da CVM, relatórios corporativos e outras fontes",
+          "en": "An original database of the main asset managers operating in Brazil, built from CVM filings, corporate reports and other sources"
+        },
+        {
+          "pt": "Análise das estratégias de negócio de 6 a 10 gestoras: captação, estruturação de fundos e alocação",
+          "en": "Analysis of the business strategies of 6 to 10 asset managers: fundraising, fund structuring and allocation"
+        },
+        {
+          "pt": "Observação participante em eventos do setor e entrevistas com gestores, analistas, consultores e reguladores",
+          "en": "Participant observation at industry events and interviews with fund managers, analysts, consultants and regulators"
+        },
+        {
+          "pt": "Mapeamento geográfico dos investimentos nos três segmentos",
+          "en": "Geographic mapping of investments across the three segments"
+        },
+        {
+          "pt": "Estudos de caso, sobretudo no estado do Rio de Janeiro, sobre os efeitos dos investimentos no território",
+          "en": "Case studies, mainly in the state of Rio de Janeiro, on the territorial effects of these investments"
+        }
+      ],
+      "palavras": {
+        "pt": [
+          "Financeirização",
+          "Capitalismo de gestão de ativos",
+          "Território"
+        ],
+        "en": [
+          "Financialisation",
+          "Asset management capitalism",
+          "Territory"
+        ]
+      }
+    }
   },
   {
     "titulo": {
@@ -28,8 +82,8 @@
       "en": "Principal investigator"
     },
     "resumo": {
-      "pt": "Projeto de cooperação internacional com a Université de Neuchâtel (Suíça), em parceria com Olivier Crevoisier. Investiga a reconfiguração das periferias metropolitanas pela expansão da logística e dos investimentos imobiliários a ela associados, e em que medida essa expansão vem sendo promovida como política de desenvolvimento urbano. Inclui estágio de pesquisa do coordenador em Neuchâtel, previsto para 2027–2028.",
-      "en": "International cooperation project with the Université de Neuchâtel (Switzerland), in partnership with Olivier Crevoisier. It examines how logistics and the real estate investment tied to it are reshaping metropolitan peripheries, and to what extent this expansion is being promoted as urban development policy. Includes a research stay by the principal investigator in Neuchâtel, planned for 2027–2028."
+      "pt": "Projeto de cooperação internacional com a Université de Neuchâtel (Suíça), em parceria com Olivier Crevoisier. Investiga a reconfiguração das periferias metropolitanas pela expansão da logística e dos investimentos imobiliários a ela associados, e em que medida essa expansão vem sendo promovida como política de desenvolvimento urbano.",
+      "en": "International cooperation project with the Université de Neuchâtel (Switzerland), in partnership with Olivier Crevoisier. It examines how logistics and the real estate investment tied to it are reshaping metropolitan peripheries, and to what extent this expansion is being promoted as urban development policy."
     },
     "status": "andamento"
   },
