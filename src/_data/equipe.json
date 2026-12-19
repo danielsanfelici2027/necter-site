@@ -131,6 +131,28 @@
           }
         }
       ]
+    },
+    {
+      "titulo": {
+        "pt": "Iniciação científica",
+        "en": "Undergraduate researchers"
+      },
+      "pessoas": [
+        {
+          "nome": "Iasmim Azevedo de Oliveira",
+          "funcao": {
+            "pt": "Iniciação científica, Geografia/UFF",
+            "en": "Undergraduate researcher, Geography/UFF"
+          }
+        },
+        {
+          "nome": "Juan",
+          "funcao": {
+            "pt": "Iniciação científica, Geografia/UFF",
+            "en": "Undergraduate researcher, Geography/UFF"
+          }
+        }
+      ]
     }
   ],
   "parceiros": [
