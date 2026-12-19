@@ -14,6 +14,7 @@
         <p class="pub-autores">{{ p.autores }}</p>
         <p class="pub-titulo">{% if p.link %}<a href="{{ p.link }}">{{ p.titulo }}</a>{% else %}{{ p.titulo }}{% endif %}</p>
         <p class="miudo">{{ p.veiculo }}{% if p.status %} · {{ site.ui[p.status] | t(L) }}{% endif %}</p>
+        {% if p.aberto or p.pdf %}<p class="pub-acesso">{% if p.aberto %}<span class="aberto">{{ "Acesso aberto" if L == "pt" else "Open access" }}{% if p.licenca %} · {{ p.licenca }}{% endif %}</span>{% endif %}{% if p.pdf %} <a class="pdf" href="{{ p.pdf }}" download>PDF ↓</a>{% endif %}</p>{% endif %}
       </div>
     </li>
     {% endfor %}

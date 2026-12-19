@@ -347,3 +347,9 @@ p { margin: 0 0 1em; }
 .ano--anterior .pub-autores { font-size: .85rem; color: var(--suave); }
 .ano--anterior .miudo { font-size: .8rem; }
 @media (max-width: 700px) { .ano--anterior .pub { grid-template-columns: 1fr; } }
+
+/* Acesso aberto e PDF */
+.pub-acesso { display: flex; gap: .75rem; align-items: center; margin-top: .35rem !important; font-size: .8rem; }
+.pub-acesso .aberto { color: #2F6B3A; }
+.pub-acesso .aberto::before { content: ""; display: inline-block; width: .5rem; height: .5rem; border-radius: 50%; background: currentColor; margin-right: .4rem; vertical-align: .05rem; }
+.pub-acesso .pdf { font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--ambar, #FFBD59); }

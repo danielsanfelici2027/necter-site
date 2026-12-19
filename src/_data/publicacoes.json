@@ -1,5 +1,5 @@
 {
-  "_nota": "Produção bibliográfica de 2025 e 2026 dos membros do NECTER, conforme os currículos Lattes (consultados em 19/12/2026). O ano mais recente aparece em destaque; os anteriores, em lista compacta. tipo: artigo | livro | capitulo | wp | tese | dissertacao",
+  "_nota": "Produção bibliográfica de 2025 e 2026 dos membros do NECTER, conforme os currículos Lattes (consultados em 19/12/2026). O ano mais recente aparece em destaque; os anteriores, em lista compacta. tipo: artigo | livro | capitulo | wp | tese | dissertacao. aberto/licenca: acesso aberto conforme OpenAlex/revista; pdf: caminho do arquivo em /assets/pdf/ (só para itens com licença aberta)",
   "itens": [
     {
       "tipo": "artigo",
@@ -15,7 +15,10 @@
       "autores": "Pagin, S.; Sanfelici, D.",
       "titulo": "Bringing nuance to real estate financialisation: insights from Brazil",
       "veiculo": "Area",
-      "link": "https://doi.org/10.1111/area.70085"
+      "link": "https://doi.org/10.1111/area.70085",
+      "aberto": true,
+      "licenca": "CC BY",
+      "pdf": ""
     },
     {
       "tipo": "artigo",
@@ -31,7 +34,10 @@
       "autores": "Sanfelici, D.; Barros, G. A. B.; Magnani, M.",
       "titulo": "Geografia Econômica brasileira em perspectiva: paradigmas, internacionalização e os desafios de um pluralismo engajado",
       "veiculo": "GEOUSP: Espaço e Tempo",
-      "link": "https://doi.org/10.11606/issn.2179-0892.geousp.2026.239889"
+      "link": "https://doi.org/10.11606/issn.2179-0892.geousp.2026.239889",
+      "aberto": true,
+      "licenca": "CC BY",
+      "pdf": ""
     },
     {
       "tipo": "artigo",
@@ -39,7 +45,10 @@
       "autores": "Barros, G. A. B.",
       "titulo": "Uma abordagem territorial da financeirização do imobiliário logístico brasileiro",
       "veiculo": "Geo UERJ, v. 49",
-      "link": "https://doi.org/10.12957/GEOUERJ.2026.92473"
+      "link": "https://doi.org/10.12957/GEOUERJ.2026.92473",
+      "aberto": true,
+      "licenca": "CC BY-NC-SA",
+      "pdf": ""
     },
     {
       "tipo": "capitulo",
@@ -79,7 +88,10 @@
       "autores": "Muniz Filho, G. A.; Sanfelici, D.; Lins Filho, A. H.; Reis, R. R.",
       "titulo": "O papel dos fundos de investimento imobiliário na transformação do espaço urbano: uma análise do Opportunity no Rio de Janeiro",
       "veiculo": "urbe. Revista Brasileira de Gestão Urbana, v. 17",
-      "link": "https://doi.org/10.1590/2175-3369.017.e20250093"
+      "link": "https://doi.org/10.1590/2175-3369.017.e20250093",
+      "aberto": true,
+      "licenca": "CC BY",
+      "pdf": ""
     },
     {
       "tipo": "artigo",
@@ -87,7 +99,10 @@
       "autores": "Magnani, M.",
       "titulo": "Mirando nas constelações do dinheiro: uma nova perspectiva para compreender os fluxos de capital no espaço",
       "veiculo": "Geo UERJ, v. 48",
-      "link": "https://doi.org/10.12957/geouerj.2025.91656"
+      "link": "https://doi.org/10.12957/geouerj.2025.91656",
+      "aberto": true,
+      "licenca": "CC BY-NC-SA",
+      "pdf": ""
     },
     {
       "tipo": "wp",
