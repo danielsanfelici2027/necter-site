@@ -1,0 +1,14 @@
+{%- set L = lang -%}
+<ul class="recursos">
+  {% for d in dados %}
+  <li class="recurso">
+    <div class="recurso-topo">
+      <span class="etiqueta">{{ d.formato }}</span>
+      <span class="status status-{{ d.status }}">{{ site.ui[d.status] | t(L) }}</span>
+    </div>
+    <h2>{{ d.titulo | t(L) }}</h2>
+    <p>{{ d.texto | t(L) }}</p>
+    {% if d.link %}<a class="seta" href="{{ d.link }}">{{ "Acessar" if L == "pt" else "Open" }} →</a>{% endif %}
+  </li>
+  {% endfor %}
+</ul>

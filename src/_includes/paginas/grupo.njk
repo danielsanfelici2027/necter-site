@@ -1,0 +1,33 @@
+{%- set L = lang -%}
+<div class="duas-col">
+  <div>
+    <h2 class="secao-titulo">{{ "Como funciona" if L == "pt" else "How it works" }}</h2>
+    <ul class="modalidades">
+      {% for m in grupo.modalidades %}
+      <li>{% include "partials/logo.njk" %}<div><h3>{{ m.nome | t(L) }}</h3><p>{{ m.texto | t(L) }}</p></div></li>
+      {% endfor %}
+    </ul>
+  </div>
+  <aside class="lateral cartao-info">
+    <p class="rotulo">{{ "Quando e onde" if L == "pt" else "When and where" }}</p>
+    <p><strong>{{ grupo.frequencia | t(L) }}</strong></p>
+    <p>{{ grupo.local | t(L) }}</p>
+    <p class="miudo">{{ "Aberto a estudantes de graduação e pós-graduação. Escreva para participar." if L == "pt" else "Open to undergraduate and graduate students. Get in touch to join." }}</p>
+    <a class="seta" href="{{ site.rotas.contato[L] }}">{{ site.rotulos.contato | t(L) }} →</a>
+  </aside>
+</div>
+
+{% for s in grupo.semestres %}
+<section class="secao">
+  <h2 class="secao-titulo">{{ "Calendário" if L == "pt" else "Schedule" }} {{ s.rotulo }}</h2>
+  <ol class="calendario">
+    {% for e in s.encontros %}
+    <li>
+      <time datetime="{{ e.data }}">{{ e.data | data(L) }}</time>
+      <span class="etiqueta">{{ e.tipo | t(L) }}</span>
+      <span>{{ e.tema }}</span>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endfor %}

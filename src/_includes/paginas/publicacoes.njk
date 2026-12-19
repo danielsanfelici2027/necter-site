@@ -1,0 +1,30 @@
+{%- set L = lang -%}
+<div class="filtros" role="group" aria-label="{{ 'Filtrar por tipo' if L == 'pt' else 'Filter by type' }}">
+  <button class="filtro ativo" data-tipo="todos">{{ "Todos" if L == "pt" else "All" }}</button>
+  {% for k, v in publicacoes.tipos %}<button class="filtro" data-tipo="{{ k }}">{{ v | t(L) }}</button>{% endfor %}
+</div>
+{% for grupoAno in publicacoes.itens | porAno %}
+<section class="ano" data-ano="{{ grupoAno.ano }}">
+  <h2 class="ano-titulo">{{ grupoAno.ano }}</h2>
+  <ul class="pubs">
+    {% for p in grupoAno.itens %}
+    <li class="pub" data-tipo="{{ p.tipo }}">
+      <span class="etiqueta">{{ publicacoes.tipos[p.tipo] | t(L) }}</span>
+      <div>
+        <p class="pub-autores">{{ p.autores }}</p>
+        <p class="pub-titulo">{% if p.link %}<a href="{{ p.link }}">{{ p.titulo }}</a>{% else %}{{ p.titulo }}{% endif %}</p>
+        <p class="miudo">{{ p.veiculo }}{% if p.status %} · {{ site.ui[p.status] | t(L) }}{% endif %}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+<script>
+  document.querySelectorAll('.filtro').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.filtro').forEach(x => x.classList.toggle('ativo', x === b));
+    const t = b.dataset.tipo;
+    document.querySelectorAll('.pub').forEach(p => p.hidden = t !== 'todos' && p.dataset.tipo !== t);
+    document.querySelectorAll('.ano').forEach(a => a.hidden = !a.querySelector('.pub:not([hidden])'));
+  }));
+</script>

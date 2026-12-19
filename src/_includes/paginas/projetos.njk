@@ -1,0 +1,16 @@
+{%- set L = lang -%}
+<ul class="projetos">
+  {% for p in projetos %}
+  <li class="projeto">
+    <div class="projeto-meta">
+      <span class="etiqueta">{{ p.periodo }}</span>
+      <span class="miudo">{{ p.financiador }}</span>
+      <span class="miudo">{{ p.papel | t(L) }}</span>
+    </div>
+    <div>
+      <h2>{{ p.titulo | t(L) }}</h2>
+      <p>{{ p.resumo | t(L) }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>

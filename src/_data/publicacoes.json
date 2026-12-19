@@ -1,0 +1,37 @@
+{
+  "_nota": "Rascunho com poucos itens de exemplo. A lista completa virá do Lattes/ORCID. tipo: artigo | livro | capitulo | tese | dissertacao",
+  "itens": [
+    {
+      "tipo": "livro",
+      "ano": 2026,
+      "autores": "Magnani, M.; Sanfelici, D.",
+      "titulo": "The Architecture of Capital: Asset Managers and the Making of Financial Geographies",
+      "veiculo": "Routledge (Frontiers of Political Economy)",
+      "status": "emPreparacao",
+      "link": ""
+    },
+    {
+      "tipo": "artigo",
+      "ano": 2025,
+      "autores": "Sanfelici, D.",
+      "titulo": "Rent extraction and the making of urban frontiers: a firm-centered approach",
+      "veiculo": "Urban Geography",
+      "link": "https://doi.org/10.1080/02723638.2025.2490569"
+    },
+    {
+      "tipo": "artigo",
+      "ano": 2025,
+      "autores": "Magnani, M.",
+      "titulo": "Mirando nas constelações do dinheiro: uma nova perspectiva para compreender os fluxos de capital no espaço",
+      "veiculo": "Geo UERJ, v. 48",
+      "link": ""
+    }
+  ],
+  "tipos": {
+    "artigo": { "pt": "Artigo", "en": "Article" },
+    "livro": { "pt": "Livro", "en": "Book" },
+    "capitulo": { "pt": "Capítulo", "en": "Chapter" },
+    "tese": { "pt": "Tese", "en": "PhD thesis" },
+    "dissertacao": { "pt": "Dissertação", "en": "Master's dissertation" }
+  }
+}

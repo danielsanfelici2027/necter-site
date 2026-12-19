@@ -1,0 +1,65 @@
+{
+  "nome": "NECTER",
+  "nomeCompleto": {
+    "pt": "Núcleo de Estudos em Economia e Território",
+    "en": "Centre for Studies on Economy and Territory"
+  },
+  "instituicao": {
+    "pt": "Departamento de Geografia · Universidade Federal Fluminense",
+    "en": "Department of Geography · Universidade Federal Fluminense"
+  },
+  "url": "https://necter.com.br",
+  "email": "[e-mail a definir]",
+  "endereco": {
+    "pt": "Instituto de Geociências, Bloco O, Sala 301b · Campus da Praia Vermelha · Niterói, RJ",
+    "en": "Institute of Geosciences, Block O, Room 301b · Praia Vermelha Campus · Niterói, RJ, Brazil"
+  },
+  "rotas": {
+    "inicio":       { "pt": "/",                  "en": "/en/" },
+    "sobre":        { "pt": "/sobre/",            "en": "/en/about/" },
+    "equipe":       { "pt": "/equipe/",           "en": "/en/team/" },
+    "projetos":     { "pt": "/projetos/",         "en": "/en/projects/" },
+    "publicacoes":  { "pt": "/publicacoes/",      "en": "/en/publications/" },
+    "grupo":        { "pt": "/grupo-de-leitura/", "en": "/en/reading-group/" },
+    "dados":        { "pt": "/dados/",            "en": "/en/data/" },
+    "blog":         { "pt": "/blog/",             "en": "/en/blog/" },
+    "noticias":     { "pt": "/noticias/",         "en": "/en/news/" },
+    "contato":      { "pt": "/contato/",          "en": "/en/contact/" }
+  },
+  "menu": ["sobre", "equipe", "projetos", "publicacoes", "grupo", "dados", "blog", "noticias", "contato"],
+  "rotulos": {
+    "inicio":      { "pt": "Início", "en": "Home" },
+    "sobre":       { "pt": "Sobre", "en": "About" },
+    "equipe":      { "pt": "Equipe", "en": "Team" },
+    "projetos":    { "pt": "Projetos", "en": "Projects" },
+    "publicacoes": { "pt": "Publicações", "en": "Publications" },
+    "grupo":       { "pt": "Grupo de leitura", "en": "Reading group" },
+    "dados":       { "pt": "Dados", "en": "Data" },
+    "blog":        { "pt": "Blog", "en": "Blog" },
+    "noticias":    { "pt": "Notícias", "en": "News" },
+    "contato":     { "pt": "Contato", "en": "Contact" }
+  },
+  "ui": {
+    "lerMais":       { "pt": "Ler mais", "en": "Read more" },
+    "verTodos":      { "pt": "Ver todos", "en": "See all" },
+    "verTodas":      { "pt": "Ver todas", "en": "See all" },
+    "proximoEncontro": { "pt": "Próximo encontro", "en": "Next meeting" },
+    "ultimasPublicacoes": { "pt": "Publicações recentes", "en": "Recent publications" },
+    "doBlog":        { "pt": "Do blog", "en": "From the blog" },
+    "noticias":      { "pt": "Notícias", "en": "News" },
+    "linhas":        { "pt": "Linhas de pesquisa", "en": "Research lines" },
+    "emBreve":       { "pt": "Em breve", "en": "Coming soon" },
+    "emPreparacao":  { "pt": "Em preparação", "en": "In preparation" },
+    "coordenacao":   { "pt": "Coordenação", "en": "Coordinator" },
+    "pesquisa":      { "pt": "Pesquisa", "en": "Research" },
+    "voltar":        { "pt": "Voltar", "en": "Back" },
+    "pular":         { "pt": "Pular para o conteúdo", "en": "Skip to content" },
+    "menu":          { "pt": "Menu", "en": "Menu" },
+    "idioma":        { "pt": "English", "en": "Português" },
+    "idiomaCurto":   { "pt": "EN", "en": "PT" },
+    "semPosts":      { "pt": "Ainda não há textos publicados.", "en": "No posts yet." },
+    "porNecter":     { "pt": "Equipe NECTER", "en": "NECTER team" },
+    "direitos":      { "pt": "Conteúdo sob licença CC BY 4.0, salvo indicação.", "en": "Content under CC BY 4.0 unless stated otherwise." },
+    "vinculado":     { "pt": "Vinculado ao Programa de Pós-Graduação em Geografia (POSGEO/UFF)", "en": "Affiliated with the Graduate Program in Geography (POSGEO/UFF)" }
+  }
+}

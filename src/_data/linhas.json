@@ -1,0 +1,30 @@
+[
+  {
+    "titulo": { "pt": "Capitalismo de gestão de ativos", "en": "Asset management capitalism" },
+    "texto": {
+      "pt": "Gestoras de recursos, fundos de investimento e investidores institucionais: como organizam a propriedade e moldam territórios.",
+      "en": "Asset managers, investment funds and institutional investors: how they organise ownership and shape territories."
+    }
+  },
+  {
+    "titulo": { "pt": "Financeirização imobiliária", "en": "Real estate financialization" },
+    "texto": {
+      "pt": "Fundos imobiliários, incorporação e mercado de terras: a transformação do espaço urbano em ativo financeiro.",
+      "en": "REITs, development and land markets: the transformation of urban space into a financial asset."
+    }
+  },
+  {
+    "titulo": { "pt": "Infraestrutura e ativos verdes", "en": "Infrastructure and green assets" },
+    "texto": {
+      "pt": "Concessões, privatizações e transição energética como novas fronteiras de investimento.",
+      "en": "Concessions, privatisation and the energy transition as new investment frontiers."
+    }
+  },
+  {
+    "titulo": { "pt": "Economia política urbana", "en": "Urban political economy" },
+    "texto": {
+      "pt": "Renda da terra, extrativismo urbano e o papel do Estado na produção da cidade.",
+      "en": "Land rent, urban extractivism and the role of the state in producing the city."
+    }
+  }
+]

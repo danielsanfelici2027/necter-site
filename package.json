@@ -1,0 +1,24 @@
+{
+  "name": "necter-site",
+  "version": "1.0.0",
+  "description": "Site do NECTER",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danielsanfelici2027/necter-site.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/danielsanfelici2027/necter-site/issues"
+  },
+  "homepage": "https://github.com/danielsanfelici2027/necter-site#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  },
+  "type": "module"
+}

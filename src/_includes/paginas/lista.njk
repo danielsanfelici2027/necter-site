@@ -1,0 +1,14 @@
+{%- set L = lang -%}
+<ul class="lista-posts">
+  {% for p in collections[colecao + "_" + L] %}
+  <li>
+    <time class="miudo">{{ p.date | data(L) }}</time>
+    <div>
+      <h2><a href="{{ p.url }}">{{ p.data.titulo }}</a></h2>
+      {% if p.data.resumo %}<p>{{ p.data.resumo }}</p>{% endif %}
+    </div>
+  </li>
+  {% else %}
+  <li><p>{{ site.ui.semPosts | t(L) }}</p></li>
+  {% endfor %}
+</ul>

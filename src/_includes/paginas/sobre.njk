@@ -1,0 +1,22 @@
+{%- set L = lang -%}
+<div class="duas-col">
+  <div class="texto-longo">
+    {% if L == "pt" %}
+    <p class="destaque">O NECTER — Núcleo de Estudos em Economia e Território — reúne pesquisadores do Departamento de Geografia e do Programa de Pós-Graduação em Geografia (POSGEO) da Universidade Federal Fluminense.</p>
+    <p>O núcleo investiga as relações entre finanças, propriedade e produção do espaço. Nosso foco é o que chamamos de capitalismo de gestão de ativos: a crescente centralidade de gestoras de recursos, fundos de investimento e investidores institucionais na organização da propriedade de imóveis, infraestruturas e recursos naturais.</p>
+    <p>Partimos de uma tradição de economia política e de geografia econômica relacional para perguntar quem são esses agentes, onde estão, onde investem e por quais mecanismos extraem valor dos territórios. Combinamos construção de bases de dados, análise de documentos e entrevistas com agentes do mercado.</p>
+    <p>O núcleo mantém um grupo de leitura e pesquisa quinzenal, aberto a estudantes de graduação e pós-graduação, e parcerias com pesquisadores no Brasil, na Europa, no México e na África do Sul.</p>
+    {% else %}
+    <p class="destaque">NECTER — the Centre for Studies on Economy and Territory — brings together researchers from the Department of Geography and the Graduate Program in Geography (POSGEO) at Universidade Federal Fluminense, Brazil.</p>
+    <p>We study the relations between finance, property and the production of space. Our focus is what we call asset management capitalism: the growing centrality of asset managers, investment funds and institutional investors in organising the ownership of real estate, infrastructure and natural resources.</p>
+    <p>Drawing on political economy and relational economic geography, we ask who these actors are, where they are located, where they invest and through which mechanisms they extract value from territories. Our methods combine database building, document analysis and interviews with market actors.</p>
+    <p>The group runs a fortnightly reading and research group, open to undergraduate and graduate students, and works with partners in Brazil, Europe, Mexico and South Africa.</p>
+    {% endif %}
+  </div>
+  <aside class="lateral">
+    <h2 class="rotulo">{{ site.ui.linhas | t(L) }}</h2>
+    <ol class="linhas linhas-compactas">
+      {% for l in linhas %}<li><span class="num">0{{ loop.index }}</span><h3>{{ l.titulo | t(L) }}</h3><p>{{ l.texto | t(L) }}</p></li>{% endfor %}
+    </ol>
+  </aside>
+</div>

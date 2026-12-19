@@ -1,0 +1,66 @@
+{%- set L = lang or "pt" -%}
+{%- set outro = "en" if L == "pt" else "pt" -%}
+{%- if alt %}{% set urlOutro = alt %}{% elif chave %}{% set urlOutro = site.rotas[chave][outro] %}{% else %}{% set urlOutro = site.rotas.inicio[outro] %}{% endif -%}
+<!doctype html>
+<html lang="{{ 'pt-BR' if L == 'pt' else 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if titulo %}{{ titulo }} · {% endif %}NECTER — {{ site.nomeCompleto | t(L) }}</title>
+  <meta name="description" content="{{ descricao or (site.nomeCompleto | t(L)) + ' · UFF' }}">
+  <link rel="alternate" hreflang="{{ outro }}" href="{{ urlOutro }}">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body class="{{ classeCorpo }}">
+  <a class="pular" href="#conteudo">{{ site.ui.pular | t(L) }}</a>
+  <header class="topo">
+    <div class="topo-in">
+      <a class="marca" href="{{ site.rotas.inicio[L] }}" aria-label="NECTER — {{ site.rotulos.inicio | t(L) }}">
+        {% include "partials/logo.njk" %}
+        <span class="marca-texto"><strong>NECTER</strong><small>{{ site.nomeCompleto | t(L) }}</small></span>
+      </a>
+      <button class="menu-botao" aria-expanded="false" aria-controls="menu">{{ site.ui.menu | t(L) }}</button>
+      <nav id="menu" class="menu" aria-label="{{ site.ui.menu | t(L) }}">
+        <ul>
+          {%- for k in site.menu %}
+          <li><a href="{{ site.rotas[k][L] }}"{% if chave == k %} aria-current="page"{% endif %}>{{ site.rotulos[k] | t(L) }}</a></li>
+          {%- endfor %}
+        </ul>
+        <a class="idioma" href="{{ urlOutro }}" hreflang="{{ outro }}" lang="{{ outro }}" title="{{ site.ui.idioma | t(L) }}">{{ site.ui.idiomaCurto | t(L) }}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    {{ content | safe }}
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-in">
+      <div class="rodape-marca">
+        {% include "partials/logo.njk" %}
+        <div>
+          <strong>NECTER</strong>
+          <p>{{ site.nomeCompleto | t(L) }}<br>{{ site.instituicao | t(L) }}</p>
+        </div>
+      </div>
+      <div class="rodape-col">
+        <p>{{ site.endereco | t(L) }}</p>
+        <p>{{ site.email }}</p>
+      </div>
+      <div class="rodape-col">
+        <p>{{ site.ui.vinculado | t(L) }}</p>
+        <p class="miudo">{{ site.ui.direitos | t(L) }}</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const b = document.querySelector('.menu-botao'), m = document.getElementById('menu');
+    b.addEventListener('click', () => { const a = b.getAttribute('aria-expanded') === 'true'; b.setAttribute('aria-expanded', !a); m.classList.toggle('aberto', !a); });
+  </script>
+</body>
+</html>

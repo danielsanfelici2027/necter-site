@@ -1,0 +1,77 @@
+{%- set L = lang -%}
+<section class="heroi">
+  <div class="heroi-in">
+    <p class="rotulo">{{ site.instituicao | t(L) }}</p>
+    <h1>{% if L == "pt" %}Quem gere o capital que produz o território?{% else %}Who manages the capital that makes territory?{% endif %}</h1>
+    <p class="heroi-texto">{% if L == "pt" %}O NECTER estuda como gestoras de recursos, fundos de investimento e o mercado financeiro transformam cidades, infraestruturas e paisagens no Brasil e na América Latina.{% else %}NECTER studies how asset managers, investment funds and financial markets transform cities, infrastructure and landscapes in Brazil and Latin America.{% endif %}</p>
+    <div class="heroi-acoes">
+      <a class="botao" href="{{ site.rotas.sobre[L] }}">{{ site.rotulos.sobre | t(L) }} →</a>
+      <a class="botao botao-linha" href="{{ site.rotas.grupo[L] }}">{{ site.rotulos.grupo | t(L) }}</a>
+    </div>
+  </div>
+  <div class="heroi-favo" aria-hidden="true">
+    {% for i in range(0, 7) %}<span class="h h{{ i }}"></span>{% endfor %}
+  </div>
+</section>
+
+<section class="faixa">
+  <div class="faixa-in">
+    <h2 class="rotulo">{{ site.ui.linhas | t(L) }}</h2>
+    <ol class="linhas">
+      {% for l in linhas %}
+      <li><span class="num">0{{ loop.index }}</span><h3>{{ l.titulo | t(L) }}</h3><p>{{ l.texto | t(L) }}</p></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="faixa faixa-clara">
+  <div class="faixa-in grade-3">
+    {%- set prox = grupo.semestres | proximoEncontro -%}
+    <div class="bloco">
+      <h2 class="rotulo">{{ site.ui.proximoEncontro | t(L) }}</h2>
+      {% if prox %}
+      <p class="data-grande">{{ prox.data | data(L) }}</p>
+      <p>{{ prox.tipo | t(L) }}{% if prox.tema %} — {{ prox.tema }}{% endif %}</p>
+      <p class="miudo">{{ grupo.local | t(L) }}</p>
+      {% else %}
+      <p class="data-grande">{{ "Calendário em breve" if L == "pt" else "Schedule coming soon" }}</p>
+      <p>{{ "Os encontros do próximo semestre serão divulgados aqui." if L == "pt" else "Next semester's meetings will be announced here." }}</p>
+      {% endif %}
+      <a class="seta" href="{{ site.rotas.grupo[L] }}">{{ site.ui.verTodos | t(L) }} →</a>
+    </div>
+    <div class="bloco">
+      <h2 class="rotulo">{{ site.ui.ultimasPublicacoes | t(L) }}</h2>
+      <ul class="lista-curta">
+        {% for p in publicacoes.itens | limite(3) %}
+        <li><span class="miudo">{{ p.ano }} · {{ p.veiculo }}</span>{% if p.link %}<a href="{{ p.link }}">{{ p.titulo }}</a>{% else %}<span>{{ p.titulo }}</span>{% endif %}</li>
+        {% endfor %}
+      </ul>
+      <a class="seta" href="{{ site.rotas.publicacoes[L] }}">{{ site.ui.verTodas | t(L) }} →</a>
+    </div>
+    <div class="bloco">
+      <h2 class="rotulo">{{ site.ui.noticias | t(L) }}</h2>
+      <ul class="lista-curta">
+        {% for n in collections["noticias_" + L] | limite(3) %}
+        <li><span class="miudo">{{ n.date | data(L) }}</span><a href="{{ n.url }}">{{ n.data.titulo }}</a></li>
+        {% else %}<li>{{ site.ui.semPosts | t(L) }}</li>{% endfor %}
+      </ul>
+      <a class="seta" href="{{ site.rotas.noticias[L] }}">{{ site.ui.verTodas | t(L) }} →</a>
+    </div>
+  </div>
+</section>
+
+<section class="faixa faixa-escura">
+  <div class="faixa-in">
+    <h2 class="rotulo">{{ site.ui.doBlog | t(L) }}</h2>
+    <div class="cartoes">
+      {% for p in collections["blog_" + L] | limite(3) %}
+      <a class="cartao-post" href="{{ p.url }}">
+        <span class="miudo">{{ p.date | data(L) }}</span>
+        <h3>{{ p.data.titulo }}</h3>
+        <p>{{ p.data.resumo }}</p>
+      </a>
+      {% else %}<p>{{ site.ui.semPosts | t(L) }}</p>{% endfor %}
+    </div>
+  </div>
+</section>

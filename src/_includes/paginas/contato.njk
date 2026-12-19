@@ -1,0 +1,19 @@
+{%- set L = lang -%}
+<div class="duas-col">
+  <div class="texto-longo">
+    <h2 class="secao-titulo">{{ "Como participar" if L == "pt" else "How to get involved" }}</h2>
+    {% if L == "pt" %}
+    <p>Os encontros do grupo de leitura são abertos a estudantes de graduação e pós-graduação interessados nos temas do núcleo. Para participar, escreva para o e-mail ao lado.</p>
+    <p>Interessados em mestrado ou doutorado sob orientação no NECTER devem acompanhar os editais de seleção do <a href="https://posgeo-uff.com.br">POSGEO/UFF</a> e podem entrar em contato antes para conversar sobre o projeto.</p>
+    {% else %}
+    <p>Reading group meetings are open to undergraduate and graduate students interested in our themes. To join, write to the address on the side.</p>
+    <p>Prospective master's and PhD students should follow the admissions calls of <a href="https://posgeo-uff.com.br">POSGEO/UFF</a> and are welcome to get in touch beforehand to discuss their project.</p>
+    {% endif %}
+  </div>
+  <aside class="lateral cartao-info">
+    <p class="rotulo">E-mail</p>
+    <p><strong>{{ site.email }}</strong></p>
+    <p class="rotulo">{{ "Endereço" if L == "pt" else "Address" }}</p>
+    <p>{{ site.endereco | t(L) }}</p>
+  </aside>
+</div>

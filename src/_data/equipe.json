@@ -1,0 +1,52 @@
+{
+  "_nota": "Rascunho: confirmar nomes, vínculos e links (Lattes/ORCID) antes de publicar. Fotos vão em src/assets/img/equipe/.",
+  "grupos": [
+    {
+      "titulo": { "pt": "Coordenação", "en": "Coordinator" },
+      "pessoas": [
+        {
+          "nome": "Daniel Sanfelici",
+          "funcao": { "pt": "Professor Associado, Departamento de Geografia (UFF)", "en": "Associate Professor, Department of Geography (UFF)" },
+          "bio": {
+            "pt": "Bolsista de Produtividade CNPq (PQ-2) e Cientista do Nosso Estado (FAPERJ). Pesquisa a financeirização imobiliária, o capitalismo de gestão de ativos e a economia política urbana no Brasil e na América Latina.",
+            "en": "CNPq Research Productivity Fellow (PQ-2) and FAPERJ Cientista do Nosso Estado. Works on real estate financialization, asset management capitalism and urban political economy in Brazil and Latin America."
+          },
+          "lattes": "",
+          "orcid": "",
+          "foto": ""
+        }
+      ]
+    },
+    {
+      "titulo": { "pt": "Doutorado", "en": "PhD candidates" },
+      "pessoas": [
+        { "nome": "Gabriel Amilton Bezerra Barros", "funcao": { "pt": "Doutorando, POSGEO/UFF", "en": "PhD candidate, POSGEO/UFF" } },
+        { "nome": "Marcelo Luiz Delizio Araujo", "funcao": { "pt": "Doutorando, POSGEO/UFF", "en": "PhD candidate, POSGEO/UFF" } },
+        { "nome": "Marcos Vinicius Ribeiro", "funcao": { "pt": "Doutorando, POSGEO/UFF", "en": "PhD candidate, POSGEO/UFF" } },
+        { "nome": "Pedro Henrique Pereira Leite dos Santos", "funcao": { "pt": "Doutorando, POSGEO/UFF", "en": "PhD candidate, POSGEO/UFF" } }
+      ]
+    },
+    {
+      "titulo": { "pt": "Mestrado", "en": "Master's students" },
+      "pessoas": [
+        { "nome": "Asafe de Oliveira Gonçalves Dias", "funcao": { "pt": "Mestrando, POSGEO/UFF", "en": "Master's student, POSGEO/UFF" } },
+        { "nome": "Calvin Monteiro Borges", "funcao": { "pt": "Mestrando, POSGEO/UFF", "en": "Master's student, POSGEO/UFF" } },
+        { "nome": "Guilherme de Almeida Muniz Filho", "funcao": { "pt": "Mestrando, POSGEO/UFF", "en": "Master's student, POSGEO/UFF" } }
+      ]
+    },
+    {
+      "titulo": { "pt": "Pesquisadores associados", "en": "Associate researchers" },
+      "pessoas": [
+        { "nome": "Maira Magnani", "funcao": { "pt": "FFLCH/USP", "en": "FFLCH/USP" } },
+        { "nome": "Maria Fiszon", "funcao": { "pt": "[vínculo a confirmar]", "en": "[affiliation to confirm]" } }
+      ]
+    }
+  ],
+  "parceiros": [
+    { "nome": "Olivier Crevoisier", "instituicao": "Université de Neuchâtel", "pais": { "pt": "Suíça", "en": "Switzerland" } },
+    { "nome": "Ludovic Halbert", "instituicao": "LATTS · Université Gustave Eiffel", "pais": { "pt": "França", "en": "France" } },
+    { "nome": "José Gasca Zamora", "instituicao": "UNAM", "pais": { "pt": "México", "en": "Mexico" } },
+    { "nome": "Sarita Pillay Gonzalez", "instituicao": "University of the Witwatersrand", "pais": { "pt": "África do Sul", "en": "South Africa" } },
+    { "nome": "Lúcia Shimbo", "instituicao": "Universidade de São Paulo", "pais": { "pt": "Brasil", "en": "Brazil" } }
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "titulo": {
+      "pt": "A indústria de gestão de ativos no Brasil: uma análise da geografia dos investimentos e das práticas de extração de valor",
+      "en": "The asset management industry in Brazil: the geography of investment and practices of value extraction"
+    },
+    "financiador": "FAPERJ · Cientista do Nosso Estado",
+    "periodo": "2026–2028",
+    "papel": { "pt": "Coordenação", "en": "Principal investigator" },
+    "resumo": {
+      "pt": "Mapeia as gestoras de recursos que operam no Brasil, onde estão, onde investem e como extraem valor de imóveis, infraestrutura e ativos verdes. É o eixo do grupo de leitura e pesquisa do NECTER.",
+      "en": "Maps the asset managers operating in Brazil: where they are, where they invest and how they extract value from real estate, infrastructure and green assets. It anchors NECTER's reading and research group."
+    },
+    "status": "andamento"
+  },
+  {
+    "titulo": {
+      "pt": "Extrativismo como política de desenvolvimento urbano?",
+      "en": "Extractivism as urban development policy?"
+    },
+    "financiador": "CNPq · Chamada PICTI nº 16/2025",
+    "periodo": "[a confirmar]",
+    "papel": { "pt": "Coordenação", "en": "Principal investigator" },
+    "resumo": {
+      "pt": "[Resumo a escrever.] Inclui estágio de pesquisa na Université de Neuchâtel, com Olivier Crevoisier.",
+      "en": "[Summary to be written.] Includes a research stay at the Université de Neuchâtel with Olivier Crevoisier."
+    },
+    "status": "andamento"
+  },
+  {
+    "titulo": { "pt": "Projeto PAPIIT (UNAM) — [título a confirmar]", "en": "PAPIIT project (UNAM) — [title to confirm]" },
+    "financiador": "UNAM · PAPIIT",
+    "periodo": "[a confirmar]",
+    "papel": { "pt": "Membro da equipe · coord. José Gasca Zamora", "en": "Team member · PI José Gasca Zamora" },
+    "resumo": { "pt": "[Resumo a escrever.]", "en": "[Summary to be written.]" },
+    "status": "andamento"
+  },
+  {
+    "titulo": { "pt": "FinPlanet — [título a confirmar]", "en": "FinPlanet — [title to confirm]" },
+    "financiador": "[a confirmar]",
+    "periodo": "[a confirmar]",
+    "papel": { "pt": "Membro da equipe · coord. Lúcia Shimbo (USP)", "en": "Team member · PI Lúcia Shimbo (USP)" },
+    "resumo": { "pt": "[Resumo a escrever.]", "en": "[Summary to be written.]" },
+    "status": "andamento"
+  }
+]

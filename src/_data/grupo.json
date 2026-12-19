@@ -1,0 +1,31 @@
+{
+  "local": { "pt": "Sala 301b, Bloco O · Campus da Praia Vermelha (UFF)", "en": "Room 301b, Block O · Praia Vermelha Campus (UFF)" },
+  "frequencia": { "pt": "Quinzenal, às sextas-feiras", "en": "Every other Friday" },
+  "modalidades": [
+    {
+      "nome": { "pt": "Leitura e discussão coletiva", "en": "Collective reading and discussion" },
+      "texto": { "pt": "Discussão de um texto escolhido pelo grupo, conduzida por um ou dois membros.", "en": "Discussion of a text chosen by the group, led by one or two members." }
+    },
+    {
+      "nome": { "pt": "Seminários de pesquisa", "en": "Research seminars" },
+      "texto": { "pt": "Membros apresentam pesquisas em andamento (projetos, capítulos, artigos) e recebem comentários do grupo.", "en": "Members present work in progress (projects, chapters, papers) and receive feedback from the group." }
+    },
+    {
+      "nome": { "pt": "Conversa com o/a autor/a", "en": "Conversation with the author" },
+      "texto": { "pt": "Pesquisadores convidados, do Brasil e do exterior, discutem um trabalho próprio com o grupo.", "en": "Invited researchers from Brazil and abroad discuss their own work with the group." }
+    }
+  ],
+  "semestres": [
+    {
+      "rotulo": "2026.2",
+      "encontros": [
+        { "data": "2026-08-14", "tipo": { "pt": "[a preencher]", "en": "[to fill in]" }, "tema": "" },
+        { "data": "2026-09-04", "tipo": { "pt": "Conversa com a autora", "en": "Conversation with the author" }, "tema": "Sarita Pillay Gonzalez (University of the Witwatersrand) — Consolidating homegrown property empires and transforming a local state" },
+        { "data": "2026-10-08", "tipo": { "pt": "[a preencher]", "en": "[to fill in]" }, "tema": "" },
+        { "data": "2026-10-23", "tipo": { "pt": "[a preencher]", "en": "[to fill in]" }, "tema": "" },
+        { "data": "2026-11-13", "tipo": { "pt": "[a preencher]", "en": "[to fill in]" }, "tema": "" },
+        { "data": "2026-12-04", "tipo": { "pt": "[a preencher]", "en": "[to fill in]" }, "tema": "" }
+      ]
+    }
+  ]
+}

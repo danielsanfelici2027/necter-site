@@ -1,0 +1,32 @@
+[
+  {
+    "titulo": { "pt": "Base de gestoras de recursos no Brasil", "en": "Database of asset managers in Brazil" },
+    "texto": {
+      "pt": "Cerca de 130 gestoras de recursos com operação no Brasil, com sede, volume sob gestão e classes de ativos. Montada a partir de rankings públicos de 2025.",
+      "en": "Around 130 asset managers operating in Brazil, with headquarters, assets under management and asset classes. Built from public 2025 rankings."
+    },
+    "formato": "CSV · painel interativo",
+    "status": "emPreparacao",
+    "link": ""
+  },
+  {
+    "titulo": { "pt": "Notas técnicas", "en": "Technical notes" },
+    "texto": {
+      "pt": "Textos curtos sobre fontes de dados, métodos e conceitos usados nas pesquisas do núcleo.",
+      "en": "Short texts on data sources, methods and concepts used in the group's research."
+    },
+    "formato": "PDF",
+    "status": "emBreve",
+    "link": ""
+  },
+  {
+    "titulo": { "pt": "Bibliografia do grupo de leitura", "en": "Reading group bibliography" },
+    "texto": {
+      "pt": "Todos os textos discutidos nos encontros, organizados por semestre e por tema.",
+      "en": "Every text discussed in our meetings, organised by semester and topic."
+    },
+    "formato": "Lista · Zotero",
+    "status": "emBreve",
+    "link": ""
+  }
+]

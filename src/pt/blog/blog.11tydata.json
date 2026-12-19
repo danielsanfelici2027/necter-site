@@ -1,0 +1,1 @@
+{ "layout": "layouts/post.njk", "chave": "blog", "permalink": "/blog/{{ page.fileSlug }}/" }
