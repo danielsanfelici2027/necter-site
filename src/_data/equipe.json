@@ -139,6 +139,18 @@
       },
       "pessoas": [
         {
+          "nome": "Andrey Souza Cruz Navega",
+          "funcao": {
+            "pt": "Mestrando, POSGEO/UFF",
+            "en": "Master's student, POSGEO/UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/3350227708482560",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
+        },
+        {
           "nome": "Asafe de Oliveira Gonçalves Dias",
           "funcao": {
             "pt": "Mestrando, POSGEO/UFF",
