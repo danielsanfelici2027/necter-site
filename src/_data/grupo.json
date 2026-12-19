@@ -1,30 +1,120 @@
 {
-  "local": { "pt": "Sala 301b, Bloco O · Campus da Praia Vermelha (UFF)", "en": "Room 301b, Block O · Praia Vermelha Campus (UFF)" },
-  "frequencia": { "pt": "Quinzenal, às sextas-feiras", "en": "Every other Friday" },
+  "local": {
+    "pt": "Laboratório NUPACT/NECTER · Sala 301b, Bloco O · Campus da Praia Vermelha (UFF)",
+    "en": "NUPACT/NECTER Lab · Room 301b, Block O · Praia Vermelha Campus (UFF)"
+  },
+  "frequencia": {
+    "pt": "Encontros mensais, às sextas-feiras à tarde",
+    "en": "Monthly meetings, on Friday afternoons"
+  },
   "modalidades": [
     {
-      "nome": { "pt": "Leitura e discussão coletiva", "en": "Collective reading and discussion" },
-      "texto": { "pt": "Discussão de um texto escolhido pelo grupo, conduzida por um ou dois membros.", "en": "Discussion of a text chosen by the group, led by one or two members." }
+      "nome": {
+        "pt": "Leitura e discussão coletiva",
+        "en": "Collective reading and discussion"
+      },
+      "texto": {
+        "pt": "Leitura e debate de artigos sobre mercado imobiliário, habitação, infraestrutura, ativos verdes e o setor financeiro. Em cada encontro, um/a participante sistematiza o texto e conduz a discussão.",
+        "en": "Reading and debate of papers on real estate, housing, infrastructure, green assets and finance. At each meeting, one participant summarises the text and leads the discussion."
+      }
     },
     {
-      "nome": { "pt": "Seminários de pesquisa", "en": "Research seminars" },
-      "texto": { "pt": "Membros apresentam pesquisas em andamento (projetos, capítulos, artigos) e recebem comentários do grupo.", "en": "Members present work in progress (projects, chapters, papers) and receive feedback from the group." }
+      "nome": {
+        "pt": "Seminários de pesquisa",
+        "en": "Research seminars"
+      },
+      "texto": {
+        "pt": "Participantes apresentam pesquisas em andamento ou concluídas, em exposições de 10 a 20 minutos, seguidas de debate teórico, metodológico e empírico.",
+        "en": "Participants present ongoing or completed research in 10–20 minute talks, followed by theoretical, methodological and empirical discussion."
+      }
     },
     {
-      "nome": { "pt": "Conversa com o/a autor/a", "en": "Conversation with the author" },
-      "texto": { "pt": "Pesquisadores convidados, do Brasil e do exterior, discutem um trabalho próprio com o grupo.", "en": "Invited researchers from Brazil and abroad discuss their own work with the group." }
+      "nome": {
+        "pt": "Conversa com o/a autor/a",
+        "en": "Conversation with the author"
+      },
+      "texto": {
+        "pt": "Pesquisadores/as de outras universidades apresentam um texto previamente acordado com o grupo, seguido de debate aberto.",
+        "en": "Researchers from other universities present a text agreed in advance with the group, followed by an open discussion."
+      }
     }
   ],
   "semestres": [
     {
       "rotulo": "2026.2",
       "encontros": [
-        { "data": "2026-08-14", "tipo": { "pt": "[a preencher]", "en": "[to fill in]" }, "tema": "" },
-        { "data": "2026-09-04", "tipo": { "pt": "Conversa com a autora", "en": "Conversation with the author" }, "tema": "Sarita Pillay Gonzalez (University of the Witwatersrand) — Consolidating homegrown property empires and transforming a local state" },
-        { "data": "2026-10-08", "tipo": { "pt": "[a preencher]", "en": "[to fill in]" }, "tema": "" },
-        { "data": "2026-10-23", "tipo": { "pt": "[a preencher]", "en": "[to fill in]" }, "tema": "" },
-        { "data": "2026-11-13", "tipo": { "pt": "[a preencher]", "en": "[to fill in]" }, "tema": "" },
-        { "data": "2026-12-04", "tipo": { "pt": "[a preencher]", "en": "[to fill in]" }, "tema": "" }
+        {
+          "data": "2026-08-14",
+          "tipo": {
+            "pt": "Seminário de pesquisa",
+            "en": "Research seminar"
+          },
+          "tema": "Pedro Leite — Redes de controle financeiro e captura de renda territorial no setor elétrico brasileiro: gestoras de ativos e o laboratório de redução de risco",
+          "ref": {
+            "pt": "Projeto de doutorado. Encontro remoto.",
+            "en": "PhD project. Online meeting."
+          }
+        },
+        {
+          "data": "2026-09-04",
+          "tipo": {
+            "pt": "Conversa com o/a autor/a",
+            "en": "Conversation with the author"
+          },
+          "tema": "Sarita Pillay Gonzalez (University of the Witwatersrand) — Consolidating homegrown property empires and transforming a local state: the multiple trajectories behind commercial cityscapes in Johannesburg after apartheid",
+          "ref": {
+            "pt": "Environment and Planning A: Economy and Space, 2026. Encontro em inglês, com participação remota da autora.",
+            "en": "Environment and Planning A: Economy and Space, 2026. Held in English, with the author joining remotely."
+          }
+        },
+        {
+          "data": "2026-09-25",
+          "tipo": {
+            "pt": "Leitura e discussão coletiva",
+            "en": "Collective reading and discussion"
+          },
+          "tema": "Robinson, J. et al. — Beyond variegation: the territorialisation of states, communities and developers in large-scale developments in Johannesburg, Shanghai and London",
+          "ref": {
+            "pt": "Urban Studies, 59(8), 2022. Sistematização: Marcos Vinicius Ribeiro.",
+            "en": "Urban Studies, 59(8), 2022. Discussion led by Marcos Vinicius Ribeiro."
+          }
+        },
+        {
+          "data": "2026-11-06",
+          "tipo": {
+            "pt": "Seminário de pesquisa",
+            "en": "Research seminar"
+          },
+          "tema": "Maria Fiszon — Airbnb's effects on the housing market and its relationship with urban tourism: an analysis of shared accommodation in Rio de Janeiro, Brazil",
+          "ref": {
+            "pt": "",
+            "en": ""
+          }
+        },
+        {
+          "data": "2026-11-26",
+          "tipo": {
+            "pt": "Conversa com o/a autor/a",
+            "en": "Conversation with the author"
+          },
+          "tema": "Luis Fuentes (Pontificia Universidad Católica de Chile) — A financeirização do aluguel residencial no Chile",
+          "ref": {
+            "pt": "Apresentação em espanhol. Encontro remoto.",
+            "en": "Talk in Spanish. Online meeting."
+          }
+        },
+        {
+          "data": "2026-12-04",
+          "tipo": {
+            "pt": "Seminário de pesquisa",
+            "en": "Research seminar"
+          },
+          "tema": "Daniel Sanfelici e Gabriel Barros — Peri-urban entrepreneurialism and the emergence of financialized logistics hubs",
+          "ref": {
+            "pt": "Sobre a formação de Extrema (MG) como polo logístico. Encerramento do semestre e planejamento de 2027.",
+            "en": "On the rise of Extrema (Minas Gerais) as a logistics hub. End-of-semester meeting and planning for 2027."
+          }
+        }
       ]
     }
   ]

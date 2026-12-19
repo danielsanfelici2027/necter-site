@@ -284,7 +284,7 @@ p { margin: 0 0 1em; }
 .modalidades h3 { font-size: 1.2rem; margin-bottom: .3rem; }
 .modalidades p { margin: 0; color: var(--suave); }
 .calendario { list-style: none; margin: 0; padding: 0; }
-.calendario li { display: grid; grid-template-columns: 220px 220px 1fr; gap: 1rem; align-items: baseline; padding: 1rem 0; border-bottom: 1px solid var(--linha); }
+.calendario li { display: grid; grid-template-columns: 190px 230px 1fr; gap: 1rem; align-items: baseline; padding: 1rem 0; border-bottom: 1px solid var(--linha); }
 .calendario time { font: 700 1.15rem var(--f-titulo); }
 .calendario .etiqueta { justify-self: start; }
 @media (max-width: 800px) { .calendario li { grid-template-columns: 1fr; gap: .4rem; } }
@@ -323,3 +323,4 @@ p { margin: 0 0 1em; }
 .egressos { list-style: none; margin: 0; padding: 0; }
 .egressos li { display: grid; grid-template-columns: 70px 1fr; gap: 1rem; padding: .8rem 0; border-bottom: 1px solid var(--linha); }
 .egressos p { margin: .15rem 0 0; color: var(--suave); font-size: .92rem; }
+.calendario .miudo { margin: .3rem 0 0; }
