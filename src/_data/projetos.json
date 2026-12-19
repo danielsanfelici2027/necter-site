@@ -6,7 +6,10 @@
     },
     "financiador": "FAPERJ · Cientista do Nosso Estado",
     "periodo": "2026–2028",
-    "papel": { "pt": "Coordenação", "en": "Principal investigator" },
+    "papel": {
+      "pt": "Coordenação",
+      "en": "Principal investigator"
+    },
     "resumo": {
       "pt": "Mapeia as gestoras de recursos que operam no Brasil, onde estão, onde investem e como extraem valor de imóveis, infraestrutura e ativos verdes. É o eixo do grupo de leitura e pesquisa do NECTER.",
       "en": "Maps the asset managers operating in Brazil: where they are, where they invest and how they extract value from real estate, infrastructure and green assets. It anchors NECTER's reading and research group."
@@ -20,7 +23,10 @@
     },
     "financiador": "CNPq · Chamada PICTI nº 16/2025",
     "periodo": "[a confirmar]",
-    "papel": { "pt": "Coordenação", "en": "Principal investigator" },
+    "papel": {
+      "pt": "Coordenação",
+      "en": "Principal investigator"
+    },
     "resumo": {
       "pt": "[Resumo a escrever.] Inclui estágio de pesquisa na Université de Neuchâtel, com Olivier Crevoisier.",
       "en": "[Summary to be written.] Includes a research stay at the Université de Neuchâtel with Olivier Crevoisier."
@@ -28,19 +34,37 @@
     "status": "andamento"
   },
   {
-    "titulo": { "pt": "Projeto PAPIIT (UNAM) — [título a confirmar]", "en": "PAPIIT project (UNAM) — [title to confirm]" },
+    "titulo": {
+      "pt": "Projeto PAPIIT (UNAM) — [título a confirmar]",
+      "en": "PAPIIT project (UNAM) — [title to confirm]"
+    },
     "financiador": "UNAM · PAPIIT",
     "periodo": "[a confirmar]",
-    "papel": { "pt": "Membro da equipe · coord. José Gasca Zamora", "en": "Team member · PI José Gasca Zamora" },
-    "resumo": { "pt": "[Resumo a escrever.]", "en": "[Summary to be written.]" },
+    "papel": {
+      "pt": "Membro da equipe · coord. José Gasca Zamora",
+      "en": "Team member · PI José Gasca Zamora"
+    },
+    "resumo": {
+      "pt": "[Resumo a escrever.]",
+      "en": "[Summary to be written.]"
+    },
     "status": "andamento"
   },
   {
-    "titulo": { "pt": "FinPlanet — [título a confirmar]", "en": "FinPlanet — [title to confirm]" },
-    "financiador": "[a confirmar]",
-    "periodo": "[a confirmar]",
-    "papel": { "pt": "Membro da equipe · coord. Lúcia Shimbo (USP)", "en": "Team member · PI Lúcia Shimbo (USP)" },
-    "resumo": { "pt": "[Resumo a escrever.]", "en": "[Summary to be written.]" },
+    "titulo": {
+      "pt": "FinPlanet — Financeirização planetária insustentável: especialização econômica, mercado de capitais e degradação ambiental na produção do espaço na França e no Brasil",
+      "en": "FinPlanet — Unsustainable planetary financialisation: economic specialisation, capital markets and environmental degradation in the production of space in France and Brazil"
+    },
+    "financiador": "FAPESP / ANR (França) · Processo FAPESP 2024/04684-6",
+    "periodo": "2025–2028",
+    "papel": {
+      "pt": "Membro da equipe · coord. Lúcia Shimbo (IAU/USP) e Ludovic Halbert (LATTS)",
+      "en": "Team member · PIs Lúcia Shimbo (IAU/USP) and Ludovic Halbert (LATTS)"
+    },
+    "resumo": {
+      "pt": "Cooperação internacional que reúne cerca de 20 pesquisadores de oito instituições francesas e brasileiras, entre elas a UFF. A partir do conceito de financeirização planetária, investiga como os mercados de capitais moldam as relações socioecológicas por meio da produção do espaço, com foco nos investimentos de gestoras de ativos em ativos reais — edifícios, galpões logísticos, datacenters, energia renovável, terras agrícolas e florestais — e na comparação entre França e Brasil.",
+      "en": "An international collaboration bringing together some 20 researchers from eight French and Brazilian institutions, including UFF. Building on the concept of planetary financialisation, it examines how capital markets shape socio-ecological relations through the production of space, focusing on asset managers' investments in real assets — buildings, logistics warehouses, data centres, renewable energy, farmland and forests — and on a France–Brazil comparison."
+    },
     "status": "andamento"
   }
 ]
