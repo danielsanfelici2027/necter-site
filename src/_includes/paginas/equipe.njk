@@ -12,6 +12,10 @@
         <h3>{{ p.nome }}</h3>
         <p class="miudo">{{ p.funcao | t(L) }}</p>
         {% if p.bio %}<p>{{ p.bio | t(L) }}</p>{% endif %}
+        {% if p.pesquisa and p.pesquisa.titulo %}<div class="pesquisa">
+          <p class="pesquisa-titulo"><span class="miudo">{{ "Pesquisa" if L == "pt" else "Research" }}</span>{{ p.pesquisa.titulo }}</p>
+          {% if p.pesquisa.resumo %}<details><summary>{{ "Resumo" if L == "pt" else "Abstract" }}</summary><p>{{ p.pesquisa.resumo }}</p></details>{% endif %}
+        </div>{% endif %}
         {% if p.lattes or p.orcid %}<p class="links">{% if p.lattes %}<a href="{{ p.lattes }}">Lattes</a>{% endif %}{% if p.orcid %}<a href="{{ p.orcid }}">ORCID</a>{% endif %}</p>{% endif %}
       </div>
     </li>

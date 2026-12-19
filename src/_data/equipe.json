@@ -71,7 +71,11 @@
             "en": "PhD candidate, POSGEO/UFF"
           },
           "lattes": "http://lattes.cnpq.br/2372267245389200",
-          "orcid": "https://orcid.org/0000-0002-3901-3058"
+          "orcid": "https://orcid.org/0000-0002-3901-3058",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
         },
         {
           "nome": "Marcelo Luiz Delizio Araujo",
@@ -79,7 +83,11 @@
             "pt": "Doutorando, POSGEO/UFF",
             "en": "PhD candidate, POSGEO/UFF"
           },
-          "lattes": "http://lattes.cnpq.br/9022451995166793"
+          "lattes": "http://lattes.cnpq.br/9022451995166793",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
         },
         {
           "nome": "Marcos Vinicius Ribeiro",
@@ -87,7 +95,11 @@
             "pt": "Doutorando, POSGEO/UFF",
             "en": "PhD candidate, POSGEO/UFF"
           },
-          "lattes": "http://lattes.cnpq.br/4347053308716599"
+          "lattes": "http://lattes.cnpq.br/4347053308716599",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
         },
         {
           "nome": "Pedro Henrique Pereira Leite dos Santos",
@@ -96,7 +108,11 @@
             "en": "PhD candidate, POSGEO/UFF"
           },
           "lattes": "http://lattes.cnpq.br/0832578151245096",
-          "orcid": "https://orcid.org/0000-0001-8637-7340"
+          "orcid": "https://orcid.org/0000-0001-8637-7340",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
         }
       ]
     },
@@ -112,7 +128,11 @@
             "pt": "Mestrando, POSGEO/UFF",
             "en": "Master's student, POSGEO/UFF"
           },
-          "lattes": "http://lattes.cnpq.br/5232655402728216"
+          "lattes": "http://lattes.cnpq.br/5232655402728216",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
         },
         {
           "nome": "Calvin Monteiro Borges",
@@ -121,7 +141,11 @@
             "en": "Master's student, POSGEO/UFF"
           },
           "lattes": "http://lattes.cnpq.br/3649848217031295",
-          "orcid": "https://orcid.org/0009-0004-9679-0349"
+          "orcid": "https://orcid.org/0009-0004-9679-0349",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
         },
         {
           "nome": "Guilherme de Almeida Muniz Filho",
@@ -130,7 +154,11 @@
             "en": "Master's student, POSGEO/UFF"
           },
           "lattes": "http://lattes.cnpq.br/5594099493344295",
-          "orcid": "https://orcid.org/0000-0003-1649-8328"
+          "orcid": "https://orcid.org/0000-0003-1649-8328",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
         }
       ]
     },

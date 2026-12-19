@@ -353,3 +353,14 @@ p { margin: 0 0 1em; }
 .pub-acesso .aberto { color: #2F6B3A; }
 .pub-acesso .aberto::before { content: ""; display: inline-block; width: .5rem; height: .5rem; border-radius: 50%; background: currentColor; margin-right: .4rem; vertical-align: .05rem; }
 .pub-acesso .pdf { font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--ambar, #FFBD59); }
+
+/* Pesquisa de mestrandos e doutorandos */
+.pesquisa { margin: .1rem 0 .5rem; }
+.pesquisa-titulo { font-size: .92rem; line-height: 1.4; font-style: italic; }
+.pesquisa-titulo .miudo { display: block; font-style: normal; font-size: .75rem; margin-bottom: .1rem; }
+.pesquisa details { font-size: .85rem; }
+.pesquisa summary { cursor: pointer; font-weight: 500; color: var(--grafite-2); width: fit-content; border-bottom: 2px solid var(--ambar); list-style: none; }
+.pesquisa summary::-webkit-details-marker { display: none; }
+.pesquisa summary::after { content: " +"; }
+.pesquisa details[open] summary::after { content: " −"; }
+.pesquisa details p { margin-top: .5rem; color: var(--suave); line-height: 1.55; }
