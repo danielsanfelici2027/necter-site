@@ -119,21 +119,6 @@
     },
     {
       "titulo": {
-        "pt": "Especialização",
-        "en": "Specialisation"
-      },
-      "pessoas": [
-        {
-          "nome": "Raphael Rocha dos Reis",
-          "funcao": {
-            "pt": "Especialização",
-            "en": "Specialisation student"
-          }
-        }
-      ]
-    },
-    {
-      "titulo": {
         "pt": "Iniciação científica",
         "en": "Undergraduate researchers"
       },
@@ -243,6 +228,12 @@
       "nome": "Rômulo Weckmüller Vieira",
       "ano": 2022,
       "trabalho": ""
+    },
+    {
+      "nivel": "graduacao",
+      "nome": "Raphael Rocha dos Reis",
+      "ano": 2024,
+      "trabalho": "Finanças sustentáveis na geração elétrica brasileira frente às mudanças climáticas (TCC)"
     },
     {
       "nivel": "graduacao",
