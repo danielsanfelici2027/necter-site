@@ -115,8 +115,8 @@ p { margin: 0 0 1em; }
   padding: clamp(4rem, 10vw, 8rem) var(--margem) clamp(4rem, 9vw, 7rem);
 }
 .heroi h1 {
-  font-size: clamp(2.6rem, 6.6vw, 5.6rem);
-  max-width: 15ch;
+  font-size: clamp(2.4rem, 5.6vw, 4.8rem);
+  max-width: 14ch;
   letter-spacing: -.03em;
   margin-bottom: 1.75rem;
 }

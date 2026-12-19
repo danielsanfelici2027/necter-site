@@ -2,8 +2,8 @@
 <section class="heroi">
   <div class="heroi-in">
     <p class="rotulo">{{ site.instituicao | t(L) }}</p>
-    <h1>{% if L == "pt" %}Quem gere o capital que produz o território?{% else %}Who manages the capital that makes territory?{% endif %}</h1>
-    <p class="heroi-texto">{% if L == "pt" %}O NECTER estuda como gestoras de recursos, fundos de investimento e o mercado financeiro transformam cidades, infraestruturas e paisagens no Brasil e na América Latina.{% else %}NECTER studies how asset managers, investment funds and financial markets transform cities, infrastructure and landscapes in Brazil and Latin America.{% endif %}</p>
+    <h1>{{ site.nomeCompleto | t(L) }}</h1>
+    <p class="heroi-texto">{% if L == "pt" %}Grupo de pesquisa da Universidade Federal Fluminense, criado em 2017. Investigamos como agentes econômicos, mercado imobiliário, finanças e políticas públicas transformam cidades e territórios.{% else %}A research group at Universidade Federal Fluminense, founded in 2017. We study how economic actors, real estate markets, finance and public policy transform cities and territories.{% endif %}</p>
     <div class="heroi-acoes">
       <a class="botao" href="{{ site.rotas.sobre[L] }}">{{ site.rotulos.sobre | t(L) }} →</a>
       <a class="botao botao-linha" href="{{ site.rotas.grupo[L] }}">{{ site.rotulos.grupo | t(L) }}</a>
