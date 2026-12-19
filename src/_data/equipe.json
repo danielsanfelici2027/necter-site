@@ -29,10 +29,106 @@
     },
     {
       "titulo": {
-        "pt": "Pesquisadores",
-        "en": "Researchers"
+        "pt": "Integrantes",
+        "en": "Members"
       },
       "pessoas": [
+        {
+          "nome": "Andrey Souza Cruz Navega",
+          "funcao": {
+            "pt": "Mestrando · POSGEO/UFF",
+            "en": "Master's student · POSGEO/UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/3350227708482560",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
+        },
+        {
+          "nome": "Asafe de Oliveira Gonçalves Dias",
+          "funcao": {
+            "pt": "Mestrando · POSGEO/UFF",
+            "en": "Master's student · POSGEO/UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/5232655402728216",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
+        },
+        {
+          "nome": "Calvin Monteiro Borges",
+          "funcao": {
+            "pt": "Mestrando · POSGEO/UFF",
+            "en": "Master's student · POSGEO/UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/3649848217031295",
+          "orcid": "https://orcid.org/0009-0004-9679-0349",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
+        },
+        {
+          "nome": "Gabriel Amilton Bezerra Barros",
+          "funcao": {
+            "pt": "Doutorando · POSGEO/UFF",
+            "en": "PhD candidate · POSGEO/UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/2372267245389200",
+          "orcid": "https://orcid.org/0000-0002-3901-3058",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
+        },
+        {
+          "nome": "Guilherme de Almeida Muniz Filho",
+          "funcao": {
+            "pt": "Mestrando · POSGEO/UFF",
+            "en": "Master's student · POSGEO/UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/5594099493344295",
+          "orcid": "https://orcid.org/0000-0003-1649-8328",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
+        },
+        {
+          "nome": "Iasmim Azevedo de Oliveira",
+          "funcao": {
+            "pt": "Mestranda · POSGEO/UFF",
+            "en": "Master's student · POSGEO/UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/6819320108061782",
+          "orcid": "https://orcid.org/0009-0009-6076-1833",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
+        },
+        {
+          "nome": "Isabel Emi Correa Vazquez",
+          "funcao": {
+            "pt": "Iniciação científica · Geografia/UFF",
+            "en": "Undergraduate researcher · Geography/UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/4731505381154690"
+        },
+        {
+          "nome": "Juan Poli Salabert",
+          "funcao": {
+            "pt": "Mestrando · POSGEO/UFF",
+            "en": "Master's student · POSGEO/UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/3095385602139525",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
+        },
         {
           "nome": "Maira Magnani",
           "funcao": {
@@ -47,13 +143,24 @@
           }
         },
         {
-          "nome": "Rubens Moreira Rodrigues de Carvalho",
+          "nome": "Marcelo Luiz Delizio Araujo",
           "funcao": {
-            "pt": "Pesquisador · UFF",
-            "en": "Researcher · UFF"
+            "pt": "Doutorando · POSGEO/UFF",
+            "en": "PhD candidate · POSGEO/UFF"
           },
-          "lattes": "http://lattes.cnpq.br/1612465698065711",
-          "orcid": "https://orcid.org/0000-0002-0352-4622",
+          "lattes": "http://lattes.cnpq.br/9022451995166793",
+          "pesquisa": {
+            "titulo": "",
+            "resumo": ""
+          }
+        },
+        {
+          "nome": "Marcos Vinicius Ribeiro",
+          "funcao": {
+            "pt": "Doutorando · POSGEO/UFF",
+            "en": "PhD candidate · POSGEO/UFF"
+          },
+          "lattes": "http://lattes.cnpq.br/4347053308716599",
           "pesquisa": {
             "titulo": "",
             "resumo": ""
@@ -71,57 +178,20 @@
             "titulo": "",
             "resumo": ""
           }
-        }
-      ]
-    },
-    {
-      "titulo": {
-        "pt": "Doutorado",
-        "en": "PhD candidates"
-      },
-      "pessoas": [
-        {
-          "nome": "Gabriel Amilton Bezerra Barros",
-          "funcao": {
-            "pt": "Doutorando, POSGEO/UFF",
-            "en": "PhD candidate, POSGEO/UFF"
-          },
-          "lattes": "http://lattes.cnpq.br/2372267245389200",
-          "orcid": "https://orcid.org/0000-0002-3901-3058",
-          "pesquisa": {
-            "titulo": "",
-            "resumo": ""
-          }
         },
         {
-          "nome": "Marcelo Luiz Delizio Araujo",
+          "nome": "Marina Avelar Gomes Martins",
           "funcao": {
-            "pt": "Doutorando, POSGEO/UFF",
-            "en": "PhD candidate, POSGEO/UFF"
+            "pt": "Iniciação científica · Geografia/UFF",
+            "en": "Undergraduate researcher · Geography/UFF"
           },
-          "lattes": "http://lattes.cnpq.br/9022451995166793",
-          "pesquisa": {
-            "titulo": "",
-            "resumo": ""
-          }
-        },
-        {
-          "nome": "Marcos Vinicius Ribeiro",
-          "funcao": {
-            "pt": "Doutorando, POSGEO/UFF",
-            "en": "PhD candidate, POSGEO/UFF"
-          },
-          "lattes": "http://lattes.cnpq.br/4347053308716599",
-          "pesquisa": {
-            "titulo": "",
-            "resumo": ""
-          }
+          "lattes": "http://lattes.cnpq.br/2672297647339715"
         },
         {
           "nome": "Pedro Henrique Pereira Leite dos Santos",
           "funcao": {
-            "pt": "Doutorando, POSGEO/UFF",
-            "en": "PhD candidate, POSGEO/UFF"
+            "pt": "Doutorando · POSGEO/UFF",
+            "en": "PhD candidate · POSGEO/UFF"
           },
           "lattes": "http://lattes.cnpq.br/0832578151245096",
           "orcid": "https://orcid.org/0000-0001-8637-7340",
@@ -129,113 +199,19 @@
             "titulo": "",
             "resumo": ""
           }
-        }
-      ]
-    },
-    {
-      "titulo": {
-        "pt": "Mestrado",
-        "en": "Master's students"
-      },
-      "pessoas": [
+        },
         {
-          "nome": "Andrey Souza Cruz Navega",
+          "nome": "Rubens Moreira Rodrigues de Carvalho",
           "funcao": {
-            "pt": "Mestrando, POSGEO/UFF",
-            "en": "Master's student, POSGEO/UFF"
+            "pt": "Pesquisador · UFF",
+            "en": "Researcher · UFF"
           },
-          "lattes": "http://lattes.cnpq.br/3350227708482560",
+          "lattes": "http://lattes.cnpq.br/1612465698065711",
+          "orcid": "https://orcid.org/0000-0002-0352-4622",
           "pesquisa": {
             "titulo": "",
             "resumo": ""
           }
-        },
-        {
-          "nome": "Asafe de Oliveira Gonçalves Dias",
-          "funcao": {
-            "pt": "Mestrando, POSGEO/UFF",
-            "en": "Master's student, POSGEO/UFF"
-          },
-          "lattes": "http://lattes.cnpq.br/5232655402728216",
-          "pesquisa": {
-            "titulo": "",
-            "resumo": ""
-          }
-        },
-        {
-          "nome": "Calvin Monteiro Borges",
-          "funcao": {
-            "pt": "Mestrando, POSGEO/UFF",
-            "en": "Master's student, POSGEO/UFF"
-          },
-          "lattes": "http://lattes.cnpq.br/3649848217031295",
-          "orcid": "https://orcid.org/0009-0004-9679-0349",
-          "pesquisa": {
-            "titulo": "",
-            "resumo": ""
-          }
-        },
-        {
-          "nome": "Guilherme de Almeida Muniz Filho",
-          "funcao": {
-            "pt": "Mestrando, POSGEO/UFF",
-            "en": "Master's student, POSGEO/UFF"
-          },
-          "lattes": "http://lattes.cnpq.br/5594099493344295",
-          "orcid": "https://orcid.org/0000-0003-1649-8328",
-          "pesquisa": {
-            "titulo": "",
-            "resumo": ""
-          }
-        },
-        {
-          "nome": "Iasmim Azevedo de Oliveira",
-          "funcao": {
-            "pt": "Mestranda, POSGEO/UFF",
-            "en": "Master's student, POSGEO/UFF"
-          },
-          "lattes": "http://lattes.cnpq.br/6819320108061782",
-          "orcid": "https://orcid.org/0009-0009-6076-1833",
-          "pesquisa": {
-            "titulo": "",
-            "resumo": ""
-          }
-        },
-        {
-          "nome": "Juan Poli Salabert",
-          "funcao": {
-            "pt": "Mestrando, POSGEO/UFF",
-            "en": "Master's student, POSGEO/UFF"
-          },
-          "lattes": "http://lattes.cnpq.br/3095385602139525",
-          "pesquisa": {
-            "titulo": "",
-            "resumo": ""
-          }
-        }
-      ]
-    },
-    {
-      "titulo": {
-        "pt": "Iniciação científica",
-        "en": "Undergraduate researchers"
-      },
-      "pessoas": [
-        {
-          "nome": "Isabel Emi Correa Vazquez",
-          "funcao": {
-            "pt": "Iniciação científica, Geografia/UFF",
-            "en": "Undergraduate researcher, Geography/UFF"
-          },
-          "lattes": "http://lattes.cnpq.br/4731505381154690"
-        },
-        {
-          "nome": "Marina Avelar Gomes Martins",
-          "funcao": {
-            "pt": "Iniciação científica, Geografia/UFF",
-            "en": "Undergraduate researcher, Geography/UFF"
-          },
-          "lattes": "http://lattes.cnpq.br/2672297647339715"
         }
       ]
     }
