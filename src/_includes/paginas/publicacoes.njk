@@ -1,7 +1,7 @@
 {%- set L = lang -%}
 <div class="filtros" role="group" aria-label="{{ 'Filtrar por tipo' if L == 'pt' else 'Filter by type' }}">
   <button class="filtro ativo" data-tipo="todos">{{ "Todos" if L == "pt" else "All" }}</button>
-  {% for k, v in publicacoes.tipos %}<button class="filtro" data-tipo="{{ k }}">{{ v | t(L) }}</button>{% endfor %}
+  {% for k, v in publicacoes.tipos %}{% if publicacoes.itens | temTipo(k) %}<button class="filtro" data-tipo="{{ k }}">{{ v | t(L) }}</button>{% endif %}{% endfor %}
 </div>
 {% for grupoAno in publicacoes.itens | porAno %}
 <section class="ano" data-ano="{{ grupoAno.ano }}">

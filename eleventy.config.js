@@ -32,6 +32,8 @@ export default function (eleventyConfig) {
     return todos.find((e) => e.data >= hoje) || null;
   });
 
+  eleventyConfig.addFilter("temTipo", (itens, tipo) => (itens || []).some((i) => i.tipo === tipo));
+
   eleventyConfig.addFilter("limite", (arr, n) => (arr || []).slice(0, n));
 
   for (const lang of ["pt", "en"]) {
