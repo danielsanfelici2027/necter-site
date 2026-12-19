@@ -4,7 +4,6 @@ layout: layouts/base.njk
 {%- set L = lang or "pt" -%}
 <header class="cabeca">
   <div class="cabeca-in">
-    <p class="rotulo">NECTER · {{ site.rotulos[chave] | t(L) if chave else "" }}</p>
     <h1>{{ titulo }}</h1>
     {% if intro %}<p class="cabeca-intro">{{ intro }}</p>{% endif %}
   </div>

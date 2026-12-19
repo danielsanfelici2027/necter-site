@@ -18,7 +18,7 @@
   <aside class="lateral">
     <h2 class="rotulo">{{ site.ui.linhas | t(L) }}</h2>
     <ol class="linhas linhas-compactas">
-      {% for l in linhas %}<li><span class="num">0{{ loop.index }}</span><h3>{{ l.titulo | t(L) }}</h3><ul class="palavras">{% for w in l.palavras[L] %}<li>{{ w }}</li>{% endfor %}</ul></li>{% endfor %}
+      {% for l in linhas %}<li><h3>{{ l.titulo | t(L) }}</h3><ul class="palavras">{% for w in l.palavras[L] %}<li>{{ w }}</li>{% endfor %}</ul></li>{% endfor %}
     </ol>
   </aside>
 </div>
