@@ -324,3 +324,5 @@ p { margin: 0 0 1em; }
 .egressos li { display: grid; grid-template-columns: 70px 1fr; gap: 1rem; padding: .8rem 0; border-bottom: 1px solid var(--linha); }
 .egressos p { margin: .15rem 0 0; color: var(--suave); font-size: .92rem; }
 .calendario .miudo { margin: .3rem 0 0; }
+
+[hidden] { display: none !important; }
