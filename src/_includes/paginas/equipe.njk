@@ -14,11 +14,11 @@
       <div>
         <h3>{{ p.nome }}</h3>
         <p class="miudo">{{ p.funcao | t(L) }}</p>
-        <details class="pesquisa">
+        {% if p.pesquisa %}<details class="pesquisa">
           <summary>{{ "Pesquisa" if L == "pt" else "Research" }}</summary>
           {% if p.pesquisa.titulo | t(L) %}<p class="pesquisa-titulo">{{ p.pesquisa.titulo | t(L) }}</p>{% endif %}
           {% if p.pesquisa.resumo | t(L) %}<p>{{ p.pesquisa.resumo | t(L) }}</p>{% else %}<p class="pendente">{{ "Resumo a preencher." if L == "pt" else "Summary to be added." }}</p>{% endif %}
-        </details>
+        </details>{% endif %}
         {% if p.lattes or p.orcid %}<p class="links">{% if p.lattes %}<a href="{{ p.lattes }}">Lattes</a>{% endif %}{% if p.orcid %}<a href="{{ p.orcid }}">ORCID</a>{% endif %}</p>{% endif %}
       </div>
     </li>
