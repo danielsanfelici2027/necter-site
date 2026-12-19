@@ -18,7 +18,7 @@
             "en": "CNPq Research Productivity Fellow (PQ-2) and FAPERJ Cientista do Nosso Estado. Works on real estate financialization, asset management capitalism and urban political economy in Brazil and Latin America."
           },
           "lattes": "http://lattes.cnpq.br/8245022629363967",
-          "orcid": "",
+          "orcid": "https://orcid.org/0000-0002-8292-5503",
           "foto": ""
         }
       ]
@@ -35,21 +35,26 @@
             "pt": "Pesquisadora · Stanford University",
             "en": "Researcher · Stanford University"
           },
-          "lattes": "http://lattes.cnpq.br/9587539861318834"
+          "lattes": "http://lattes.cnpq.br/9587539861318834",
+          "orcid": "https://orcid.org/0000-0002-0074-5622"
         },
         {
           "nome": "Rubens Moreira Rodrigues de Carvalho",
           "funcao": {
             "pt": "Pesquisador · UFF",
             "en": "Researcher · UFF"
-          }
+          },
+          "lattes": "http://lattes.cnpq.br/1612465698065711",
+          "orcid": "https://orcid.org/0000-0002-0352-4622"
         },
         {
           "nome": "Maria Fiszon",
           "funcao": {
             "pt": "Pós-doutoranda · UFF",
             "en": "Postdoctoral researcher · UFF"
-          }
+          },
+          "lattes": "http://lattes.cnpq.br/1335496187007848",
+          "orcid": "https://orcid.org/0000-0003-2490-2060"
         }
       ]
     },
@@ -65,7 +70,8 @@
             "pt": "Doutorando, POSGEO/UFF",
             "en": "PhD candidate, POSGEO/UFF"
           },
-          "lattes": "http://lattes.cnpq.br/2372267245389200"
+          "lattes": "http://lattes.cnpq.br/2372267245389200",
+          "orcid": "https://orcid.org/0000-0002-3901-3058"
         },
         {
           "nome": "Marcelo Luiz Delizio Araujo",
@@ -80,7 +86,8 @@
           "funcao": {
             "pt": "Doutorando, POSGEO/UFF",
             "en": "PhD candidate, POSGEO/UFF"
-          }
+          },
+          "lattes": "http://lattes.cnpq.br/4347053308716599"
         },
         {
           "nome": "Pedro Henrique Pereira Leite dos Santos",
@@ -88,7 +95,8 @@
             "pt": "Doutorando, POSGEO/UFF",
             "en": "PhD candidate, POSGEO/UFF"
           },
-          "lattes": "http://lattes.cnpq.br/0832578151245096"
+          "lattes": "http://lattes.cnpq.br/0832578151245096",
+          "orcid": "https://orcid.org/0000-0001-8637-7340"
         }
       ]
     },
@@ -111,14 +119,18 @@
           "funcao": {
             "pt": "Mestrando, POSGEO/UFF",
             "en": "Master's student, POSGEO/UFF"
-          }
+          },
+          "lattes": "http://lattes.cnpq.br/3649848217031295",
+          "orcid": "https://orcid.org/0009-0004-9679-0349"
         },
         {
           "nome": "Guilherme de Almeida Muniz Filho",
           "funcao": {
             "pt": "Mestrando, POSGEO/UFF",
             "en": "Master's student, POSGEO/UFF"
-          }
+          },
+          "lattes": "http://lattes.cnpq.br/5594099493344295",
+          "orcid": "https://orcid.org/0000-0003-1649-8328"
         }
       ]
     },
@@ -133,28 +145,33 @@
           "funcao": {
             "pt": "Iniciação científica, Geografia/UFF",
             "en": "Undergraduate researcher, Geography/UFF"
-          }
+          },
+          "lattes": "http://lattes.cnpq.br/6819320108061782",
+          "orcid": "https://orcid.org/0009-0009-6076-1833"
         },
         {
           "nome": "Isabel Emi Correa Vazquez",
           "funcao": {
             "pt": "Iniciação científica, Geografia/UFF",
             "en": "Undergraduate researcher, Geography/UFF"
-          }
+          },
+          "lattes": "http://lattes.cnpq.br/4731505381154690"
         },
         {
           "nome": "Juan Poli Salabert",
           "funcao": {
             "pt": "Iniciação científica, Geografia/UFF",
             "en": "Undergraduate researcher, Geography/UFF"
-          }
+          },
+          "lattes": "http://lattes.cnpq.br/3095385602139525"
         },
         {
           "nome": "Marina Avelar Gomes Martins",
           "funcao": {
             "pt": "Iniciação científica, Geografia/UFF",
             "en": "Undergraduate researcher, Geography/UFF"
-          }
+          },
+          "lattes": "http://lattes.cnpq.br/2672297647339715"
         }
       ]
     }
