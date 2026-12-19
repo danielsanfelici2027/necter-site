@@ -13,6 +13,8 @@
   <aside class="lateral cartao-info">
     <p class="rotulo">E-mail</p>
     <p><strong>{{ site.email }}</strong></p>
+    <p class="rotulo">Instagram</p>
+    <p><a href="https://www.instagram.com/{{ site.instagram }}/">@{{ site.instagram }}</a></p>
     <p class="rotulo">{{ "Endereço" if L == "pt" else "Address" }}</p>
     <p>{{ site.endereco | t(L) }}</p>
   </aside>
