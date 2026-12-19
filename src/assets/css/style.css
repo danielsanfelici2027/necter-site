@@ -338,7 +338,7 @@ p { margin: 0 0 1em; }
 .evento-titulo { font: 500 1.08rem/1.4 var(--f-titulo); }
 @media (max-width: 700px) { .evento { grid-template-columns: 1fr; gap: .4rem; } }
 
-/* Anos anteriores: lista compacta, sem o peso do ano corrente */
+/* Anos além dos dois mais recentes: lista compacta */
 .ano--anterior { border-top-color: var(--linha); padding-top: 1rem; }
 .ano--anterior .ano-titulo { font-size: 1.6rem; color: var(--suave); }
 .ano--anterior .pub { grid-template-columns: 130px 1fr; padding-bottom: .8rem; margin-bottom: .8rem; }
