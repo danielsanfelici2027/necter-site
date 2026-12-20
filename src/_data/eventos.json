@@ -18,22 +18,6 @@
       "titulo": ""
     },
     {
-      "proximo": true,
-      "ordem": "2027-06-01",
-      "quando": {
-        "pt": "2027",
-        "en": "2027"
-      },
-      "evento": "XIX Simpósio Nacional de Geografia Urbana (SIMPURB)",
-      "local": "Campinas",
-      "tipo": {
-        "pt": "Mesa-redonda",
-        "en": "Round table"
-      },
-      "quem": "Daniel Sanfelici",
-      "titulo": ""
-    },
-    {
       "ordem": "2026-07-01",
       "quando": {
         "pt": "1–3 de julho de 2026",
