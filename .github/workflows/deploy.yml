@@ -1,10 +1,10 @@
 name: Publicar site
 
-# Publicação só manual, até o lançamento ser aprovado.
-# No lançamento, reativar:
-#   push: { branches: [main] }
-#   schedule: [{ cron: "17 9 * * 1" }]   # toda segunda: atualiza "próximo encontro"
 on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 9 * * 1"   # toda segunda: atualiza "próximo encontro"
   workflow_dispatch:
 
 permissions:
