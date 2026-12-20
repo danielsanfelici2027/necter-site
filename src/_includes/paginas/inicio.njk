@@ -44,7 +44,7 @@
       <h2 class="rotulo">{{ site.ui.ultimasPublicacoes | t(L) }}</h2>
       <ul class="lista-curta">
         {% for p in publicacoes.itens | limite(3) %}
-        <li><span class="miudo">{{ p.ano }} · {{ p.veiculo }}</span>{% if p.link %}<a href="{{ p.link }}">{{ p.titulo }}</a>{% else %}<span>{{ p.titulo }}</span>{% endif %}</li>
+        <li><span class="miudo">{{ p.ano }} · {{ p.veiculo | t(L) }}</span>{% if p.link %}<a href="{{ p.link }}">{{ p.titulo }}</a>{% else %}<span>{{ p.titulo }}</span>{% endif %}<span class="lista-autores">{{ p.autores }}</span></li>
         {% endfor %}
       </ul>
       <a class="seta" href="{{ site.rotas.publicacoes[L] }}">{{ site.ui.verTodas | t(L) }} →</a>
