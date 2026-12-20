@@ -171,20 +171,6 @@
       "categoria": "mestrado"
     },
     {
-      "nome": "Maira Magnani",
-      "funcao": {
-        "pt": "Pesquisadora · Stanford University",
-        "en": "Researcher · Stanford University"
-      },
-      "lattes": "http://lattes.cnpq.br/9587539861318834",
-      "orcid": "https://orcid.org/0000-0002-0074-5622",
-      "pesquisa": {
-        "titulo": "",
-        "resumo": ""
-      },
-      "categoria": "pesquisador"
-    },
-    {
       "nome": "Marcelo Luiz Delizio Araujo",
       "funcao": {
         "pt": "Doutorando · POSGEO/UFF",
@@ -305,6 +291,14 @@
       "pais": {
         "pt": "Reino Unido",
         "en": "United Kingdom"
+      }
+    },
+    {
+      "nome": "Maira Magnani",
+      "instituicao": "Stanford University",
+      "pais": {
+        "pt": "Estados Unidos",
+        "en": "United States"
       }
     }
   ],
