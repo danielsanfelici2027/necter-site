@@ -379,3 +379,6 @@ p { margin: 0 0 1em; }
 .pessoa details.pesquisa p { margin-top: .5rem; line-height: 1.55; color: var(--suave); }
 .pessoa details.pesquisa .pesquisa-titulo { color: var(--grafite); font-style: italic; }
 .pessoa details.pesquisa .pendente { font-style: italic; }
+.rodape-uff { display: inline-block; margin-bottom: 1rem; opacity: .85; transition: opacity .2s; }
+.rodape-uff:hover { opacity: 1; }
+.rodape-uff img { display: block; width: 72px; height: auto; }
