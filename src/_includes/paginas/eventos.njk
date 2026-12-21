@@ -13,7 +13,6 @@
         <p class="evento-nome">{% if e.link %}<a href="{{ e.link }}">{{ e.evento }}</a>{% else %}{{ e.evento }}{% endif %}{% if e.local %}<span class="miudo"> · {{ e.local | t(L) }}</span>{% endif %}</p>
         <p class="evento-quem"><span class="etiqueta">{{ e.tipo | t(L) }}</span> {{ e.quem | t(L) }}</p>
         {% if e.titulo %}<p class="evento-titulo">“{{ e.titulo }}”</p>{% endif %}
-        {% for w in e.trabalhos %}<p class="evento-titulo">“{{ w.titulo }}” <span class="miudo">{{ w.autor }}</span></p>{% endfor %}
       </div>
     </li>
     {% endfor %}
