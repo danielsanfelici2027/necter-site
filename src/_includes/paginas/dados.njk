@@ -3,7 +3,7 @@
   {% for d in dados %}
   <li class="recurso">
     <div class="recurso-topo">
-      <span class="etiqueta">{{ d.formato }}</span>
+      <span class="etiqueta">{{ d.formato | t(L) }}</span>
       <span class="status status-{{ d.status }}">{{ site.ui[d.status] | t(L) }}</span>
     </div>
     <h2>{{ d.titulo | t(L) }}</h2>

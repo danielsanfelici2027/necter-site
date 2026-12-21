@@ -28,6 +28,6 @@ npm install
 npm start
 ```
 
-## Domínio
+## Domínio e publicação
 
-Enquanto `necter.com.br` não estiver apontado para o GitHub Pages, o site é gerado com o prefixo `/necter-site/`. Quando o domínio estiver ativo: criar `src/CNAME` com `necter.com.br` e definir a variável de repositório `PATH_PREFIX` como `/`.
+O site está em https://necter.com.br (DNS no Registro.br, `src/CNAME`). Cada push na branch `main` publica automaticamente.

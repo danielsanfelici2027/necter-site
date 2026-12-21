@@ -14,7 +14,10 @@
         "pt": "Participação",
         "en": "Participation"
       },
-      "quem": "Daniel Sanfelici, Pedro Leite, Calvin Monteiro Borges, Iasmim Azevedo de Oliveira e Juan Poli Salabert",
+      "quem": {
+        "pt": "Daniel Sanfelici, Pedro Leite, Calvin Monteiro Borges, Iasmim Azevedo de Oliveira e Juan Poli Salabert",
+        "en": "Daniel Sanfelici, Pedro Leite, Calvin Monteiro Borges, Iasmim Azevedo de Oliveira and Juan Poli Salabert"
+      },
       "titulo": ""
     },
     {
@@ -24,7 +27,10 @@
         "en": "1–3 July 2026"
       },
       "evento": "38th SASE Annual Conference — Fighting Divisions: Conflict and Power in a Post-Globalisation Order",
-      "local": "Sciences Po Bordeaux, França",
+      "local": {
+        "pt": "Sciences Po Bordeaux, França",
+        "en": "Sciences Po Bordeaux, France"
+      },
       "tipo": {
         "pt": "Comunicação",
         "en": "Paper"

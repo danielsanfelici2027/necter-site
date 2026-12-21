@@ -10,8 +10,8 @@
     <li class="evento">
       <div class="evento-quando">{{ e.quando | t(L) }}</div>
       <div>
-        <p class="evento-nome">{% if e.link %}<a href="{{ e.link }}">{{ e.evento }}</a>{% else %}{{ e.evento }}{% endif %}{% if e.local %}<span class="miudo"> · {{ e.local }}</span>{% endif %}</p>
-        <p class="evento-quem"><span class="etiqueta">{{ e.tipo | t(L) }}</span> {{ e.quem }}</p>
+        <p class="evento-nome">{% if e.link %}<a href="{{ e.link }}">{{ e.evento }}</a>{% else %}{{ e.evento }}{% endif %}{% if e.local %}<span class="miudo"> · {{ e.local | t(L) }}</span>{% endif %}</p>
+        <p class="evento-quem"><span class="etiqueta">{{ e.tipo | t(L) }}</span> {{ e.quem | t(L) }}</p>
         {% if e.titulo %}<p class="evento-titulo">“{{ e.titulo }}”</p>{% endif %}
       </div>
     </li>

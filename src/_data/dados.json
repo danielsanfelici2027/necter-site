@@ -5,7 +5,7 @@
       "pt": "Cerca de 130 gestoras de recursos com operação no Brasil, com sede, volume sob gestão e classes de ativos. Montada a partir de rankings públicos de 2025.",
       "en": "Around 130 asset managers operating in Brazil, with headquarters, assets under management and asset classes. Built from public 2025 rankings."
     },
-    "formato": "CSV · painel interativo",
+    "formato": { "pt": "CSV · painel interativo", "en": "CSV · interactive dashboard" },
     "status": "emPreparacao",
     "link": ""
   },
@@ -25,7 +25,7 @@
       "pt": "Todos os textos discutidos nos encontros, organizados por semestre e por tema.",
       "en": "Every text discussed in our meetings, organised by semester and topic."
     },
-    "formato": "Lista · Zotero",
+    "formato": { "pt": "Lista · Zotero", "en": "List · Zotero" },
     "status": "emBreve",
     "link": ""
   }
