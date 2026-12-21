@@ -139,7 +139,8 @@
           "en": "Studies the role of investment fund managers in Brazil's infrastructure sector after Operation Car Wash (Lava Jato). It examines how infrastructure and private equity funds came to occupy the space once dominated by large construction firms, and how these financial actors took part in the regulatory reforms that drove the recent cycle of concessions and privatisations."
         }
       },
-      "categoria": "mestrado"
+      "categoria": "mestrado",
+      "foto": "/assets/img/equipe/iasmim-oliveira.jpg"
     },
     {
       "nome": "Isabel Emi Correa Vazquez",
@@ -205,10 +206,18 @@
       "lattes": "http://lattes.cnpq.br/1335496187007848",
       "orcid": "https://orcid.org/0000-0003-2490-2060",
       "pesquisa": {
-        "titulo": "",
-        "resumo": ""
+        "titulo": {
+          "pt": "Efeitos da economia de plataforma no mercado imobiliário: como o Airbnb e as proptechs alteram dinâmicas habitacionais no Rio de Janeiro",
+          "en": "Effects of the platform economy on the real estate market: how Airbnb and proptechs are changing housing dynamics in Rio de Janeiro"
+        },
+        "resumo": {
+          "pt": "Os efeitos das tecnologias digitais e da economia de plataforma transformam o espaço urbano, com novas formas de consumo mediadas por plataformas digitais. No setor imobiliário, uma nova lógica de mercado aparece com as proptechs e com o Airbnb. Relações entre proprietários, locatários e hóspedes ocorrem digitalmente, transformando imóveis residenciais em um produto para investimento com a financeirização do mercado habitacional, influenciando preços e o uso do estoque habitacional. Assiste-se a uma concentração dos investimentos em áreas já valorizadas, aprofundando desigualdades espaciais no acesso à moradia e às amenidades urbanas. A pesquisa aprofunda o que foi desenvolvido no doutorado ao analisar os impactos das plataformas digitais no mercado imobiliário do Rio de Janeiro, combinando métodos estatísticos e de análise espacial. Trabalha com observações de preços residenciais, anúncios do Airbnb, amenidades urbanas, lançamentos imobiliários ligados a proptechs e perfis socioeconômicos. Serão aplicadas análises de correlação, regressão linear e regressão espacial (GWR).",
+          "en": "Digital technologies and the platform economy are transforming urban space, with new forms of consumption mediated by digital platforms. In real estate, a new market logic has emerged with proptechs and Airbnb. Relations between owners, tenants and guests take place digitally, turning homes into an investment product as the housing market is financialised, and influencing prices and the use of the housing stock. Investment is concentrating in areas that are already highly valued, deepening spatial inequalities in access to housing and urban amenities. The project builds on her doctoral research to analyse the impacts of digital platforms on Rio de Janeiro's real estate market, combining statistical methods and spatial analysis. It works with residential price observations, Airbnb listings, urban amenities, property launches linked to proptechs and socioeconomic profiles, and will apply correlation analysis, linear regression and geographically weighted regression (GWR)."
+        }
       },
-      "categoria": "pesquisador"
+      "categoria": "pesquisador",
+      "foto": "/assets/img/equipe/maria-fiszon.jpg",
+      "email": "mariafiszon@gmail.com"
     },
     {
       "nome": "Marina Avelar Gomes Martins",

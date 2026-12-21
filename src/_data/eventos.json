@@ -18,7 +18,13 @@
         "pt": "Daniel Sanfelici, Pedro Leite, Calvin Monteiro Borges, Iasmim Azevedo de Oliveira e Juan Poli Salabert",
         "en": "Daniel Sanfelici, Pedro Leite, Calvin Monteiro Borges, Iasmim Azevedo de Oliveira and Juan Poli Salabert"
       },
-      "titulo": ""
+      "titulo": "",
+      "trabalhos": [
+        {
+          "titulo": "A indústria de gestão de ativos no Brasil: uma análise a partir dos segmentos imobiliário, de infraestrutura e ESG",
+          "autor": "Iasmim Azevedo de Oliveira"
+        }
+      ]
     },
     {
       "ordem": "2026-07-01",

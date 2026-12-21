@@ -19,7 +19,7 @@
           {% if p.pesquisa.titulo | t(L) %}<p class="pesquisa-titulo">{{ p.pesquisa.titulo | t(L) }}</p>{% endif %}
           {% if p.pesquisa.resumo | t(L) %}<p>{{ p.pesquisa.resumo | t(L) }}</p>{% else %}<p class="pendente">{{ "Resumo a preencher." if L == "pt" else "Summary to be added." }}</p>{% endif %}
         </details>{% endif %}
-        {% if p.lattes or p.orcid %}<p class="links">{% if p.lattes %}<a href="{{ p.lattes }}">Lattes</a>{% endif %}{% if p.orcid %}<a href="{{ p.orcid }}">ORCID</a>{% endif %}</p>{% endif %}
+        {% if p.lattes or p.orcid or p.email %}<p class="links">{% if p.lattes %}<a href="{{ p.lattes }}">Lattes</a>{% endif %}{% if p.orcid %}<a href="{{ p.orcid }}">ORCID</a>{% endif %}{% if p.email %}<a href="mailto:{{ p.email }}">E-mail</a>{% endif %}</p>{% endif %}
       </div>
     </li>
     {% endfor %}
