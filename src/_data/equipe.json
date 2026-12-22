@@ -300,6 +300,14 @@
         "pt": "Estados Unidos",
         "en": "United States"
       }
+    },
+    {
+      "nome": "Lúcia Shimbo",
+      "instituicao": "IAU · Universidade de São Paulo",
+      "pais": {
+        "pt": "Brasil",
+        "en": "Brazil"
+      }
     }
   ],
   "egressos": [
