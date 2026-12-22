@@ -33,7 +33,7 @@
   }));
 </script>
 <section class="secao">
-  <h2 class="secao-titulo">{{ "Colaboradores" if L == "pt" else "Collaborators" }}</h2>
+  <h2 class="secao-titulo">{{ "Colaboradores no exterior" if L == "pt" else "Collaborators abroad" }}</h2>
   <ul class="parceiros">
     {% for p in equipe.parceiros %}
     <li><strong>{{ p.nome }}</strong><span>{{ p.instituicao }}</span><span class="miudo">{{ p.pais | t(L) }}</span></li>

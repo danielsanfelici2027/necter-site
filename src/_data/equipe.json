@@ -171,6 +171,20 @@
       "categoria": "mestrado"
     },
     {
+      "nome": "Lúcia Shimbo",
+      "funcao": {
+        "pt": "Pesquisadora · IAU/USP",
+        "en": "Researcher · IAU/USP"
+      },
+      "pesquisa": {
+        "titulo": "",
+        "resumo": ""
+      },
+      "categoria": "pesquisador",
+      "lattes": "https://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K4779150Z3",
+      "orcid": "https://orcid.org/0000-0002-1097-8091"
+    },
+    {
       "nome": "Marcelo Luiz Delizio Araujo",
       "funcao": {
         "pt": "Doutorando · POSGEO/UFF",
@@ -299,14 +313,6 @@
       "pais": {
         "pt": "Estados Unidos",
         "en": "United States"
-      }
-    },
-    {
-      "nome": "Lúcia Shimbo",
-      "instituicao": "IAU · Universidade de São Paulo",
-      "pais": {
-        "pt": "Brasil",
-        "en": "Brazil"
       }
     }
   ],
